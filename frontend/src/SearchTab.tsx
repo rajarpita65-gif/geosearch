@@ -21,23 +21,10 @@ const LANDMARKS = [
   { name: "Jayanagar", lat: 12.9308, lon: 77.5838 },
 ];
 
-const TILE_LAYERS = {
-  dark: {
-    label: "Dark",
-    url: "https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png",
-    attr: "&copy; OpenStreetMap &copy; CARTO",
-  },
-  light: {
-    label: "Streets",
-    url: "https://{s}.basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}{r}.png",
-    attr: "&copy; OpenStreetMap &copy; CARTO",
-  },
-  osm: {
-    label: "OSM",
-    url: "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
-    attr: "&copy; OpenStreetMap contributors",
-  },
-} as const;
+const TILE_LAYER = {
+  url: "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+  attribution: "&copy; OpenStreetMap contributors",
+};
 
 type PanelMode = "search" | "tour" | "coverage" | "hotspots";
 type HistoryItem = { id: number; label: string; lat: number; lon: number; type: string; us: number; hits: number };
@@ -91,7 +78,6 @@ export default function SearchTab() {
   const [heatmap, setHeatmap] = useState<any>(null);
 
   // Map & UI state
-  const [tileStyle, setTileStyle] = useState<keyof typeof TILE_LAYERS>("dark");
   const [showAllPois, setShowAllPois] = useState(true);
   const [showSpider, setShowSpider] = useState(true);
   const [allPois, setAllPois] = useState<any[]>([]);
@@ -499,19 +485,6 @@ export default function SearchTab() {
                 <span>Add POI</span>
               </button>
 
-              <div className="flex rounded-lg border border-[#33423d] bg-[#16201d] p-0.5">
-                {(Object.keys(TILE_LAYERS) as (keyof typeof TILE_LAYERS)[]).map((key) => (
-                  <button
-                    key={key}
-                    onClick={() => setTileStyle(key)}
-                    className={`rounded-md px-2 py-1 text-[11px] font-medium transition ${
-                      tileStyle === key ? "bg-[#243625] text-[#c1f485]" : "text-[#809286] hover:text-[#edf4eb]"
-                    }`}
-                  >
-                    {TILE_LAYERS[key].label}
-                  </button>
-                ))}
-              </div>
             </div>
           </div>
 
@@ -561,7 +534,7 @@ export default function SearchTab() {
 
           <div className="relative h-[470px] w-full">
             <MapContainer center={[q.lat, q.lon]} zoom={13} className="h-full w-full z-0">
-              <TileLayer attribution={TILE_LAYERS[tileStyle].attr} url={TILE_LAYERS[tileStyle].url} />
+              <TileLayer attribution={TILE_LAYER.attribution} url={TILE_LAYER.url} />
               <MapEvents onPick={handleMapPick} flyTarget={flyTarget} />
 
               {/* Spatial Density Heatmap Grid (2D KD-tree range count) */}
