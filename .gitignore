@@ -1,0 +1,23 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Node / Frontend
+node_modules/
+frontend/dist/
+frontend/dist-ssr/
+*.log
+*.local
+
+# C build artifacts (keep prebuilt shared libs if needed; ignore object/test binaries)
+*.o
+*.exe
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

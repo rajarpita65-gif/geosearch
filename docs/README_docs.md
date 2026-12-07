@@ -1,0 +1,1 @@
+Docs: report/GeoSearch_Report.docx|pdf (full technical content, Ch.2 algorithms, Ch.4 tests+benchmarks); docs/make_figures.py regenerates charts from the CSV; API is self-documented at /docs (FastAPI OpenAPI) when the backend runs.

@@ -1,0 +1,1501 @@
+osm_id,name,category,lat,lon,rating,open,emergency,source
+syn0000,Synthetic emergency 0000 (Yelahanka),emergency,13.0998,77.595279,,1,1,synthetic
+syn0001,Synthetic restaurant 0001 (Majestic),restaurant,12.992267,77.579916,3.7,1,0,synthetic
+syn0002,Synthetic pharmacy 0002 (Whitefield),pharmacy,12.959278,77.745874,4.5,1,0,synthetic
+syn0003,Synthetic restaurant 0003 (Koramangala),restaurant,12.928992,77.630215,3.5,1,0,synthetic
+syn0004,Synthetic restaurant 0004 (Malleshwaram),restaurant,12.979657,77.567725,3.9,1,0,synthetic
+syn0005,Synthetic emergency 0005 (Indiranagar),emergency,12.972906,77.641439,,1,1,synthetic
+syn0006,Synthetic pharmacy 0006 (MG Road),pharmacy,12.990113,77.613005,3.9,1,0,synthetic
+syn0007,Synthetic education 0007 (Whitefield),education,12.974504,77.752113,3.9,1,0,synthetic
+syn0008,Synthetic emergency 0008 (Indiranagar),emergency,12.997293,77.628574,,1,1,synthetic
+syn0009,Synthetic petrol 0009 (Banashankari),petrol,12.922755,77.540002,,1,0,synthetic
+syn0010,Synthetic education 0010 (Jayanagar),education,12.927685,77.594464,4.2,1,0,synthetic
+syn0011,Synthetic atm 0011 (Whitefield),atm,12.968155,77.750185,,1,0,synthetic
+syn0012,Synthetic restaurant 0012 (Hebbal),restaurant,13.028207,77.604469,4.3,0,0,synthetic
+syn0013,Synthetic petrol 0013 (Koramangala),petrol,12.941067,77.627195,,1,0,synthetic
+syn0014,Synthetic atm 0014 (Mysore Road),atm,12.921092,77.495987,,0,0,synthetic
+syn0015,Synthetic restaurant 0015 (Whitefield),restaurant,12.973972,77.75712,3.5,1,0,synthetic
+syn0016,Synthetic pharmacy 0016 (Indiranagar),pharmacy,12.942294,77.614857,4.9,1,0,synthetic
+syn0017,Synthetic pharmacy 0017 (Electronic City),pharmacy,12.83653,77.675955,4.1,1,0,synthetic
+syn0018,Synthetic education 0018 (Mysore Road),education,12.90545,77.485103,4.3,1,0,synthetic
+syn0019,Synthetic restaurant 0019 (Indiranagar),restaurant,12.981434,77.630505,3.0,1,0,synthetic
+syn0020,Synthetic restaurant 0020 (Electronic City),restaurant,12.849613,77.683836,3.9,1,0,synthetic
+syn0021,Synthetic emergency 0021 (Mysore Road),emergency,12.92414,77.501409,,1,1,synthetic
+syn0022,Synthetic hospital 0022 (Majestic),hospital,12.983972,77.57373,4.6,1,0,synthetic
+syn0023,Synthetic atm 0023 (Indiranagar),atm,12.978479,77.643383,,0,0,synthetic
+syn0024,Synthetic atm 0024 (Banashankari),atm,12.910487,77.547185,,1,0,synthetic
+syn0025,Synthetic atm 0025 (Jayanagar),atm,12.904409,77.595157,,1,0,synthetic
+syn0026,Synthetic emergency 0026 (Hebbal),emergency,13.031877,77.600564,,1,1,synthetic
+syn0027,Synthetic atm 0027 (Indiranagar),atm,12.978026,77.642336,,0,0,synthetic
+syn0028,Synthetic restaurant 0028 (Majestic),restaurant,12.990185,77.57524,2.6,1,0,synthetic
+syn0029,Synthetic pharmacy 0029 (Whitefield),pharmacy,12.962377,77.74593,3.3,1,0,synthetic
+syn0030,Synthetic education 0030 (Hebbal),education,13.041319,77.594564,3.5,1,0,synthetic
+syn0031,Synthetic restaurant 0031 (Hebbal),restaurant,13.05223,77.617379,2.8,1,0,synthetic
+syn0032,Synthetic petrol 0032 (Malleshwaram),petrol,13.002229,77.562137,,1,0,synthetic
+syn0033,Synthetic restaurant 0033 (Electronic City),restaurant,12.824121,77.669823,3.9,1,0,synthetic
+syn0034,Synthetic petrol 0034 (Yelahanka),petrol,13.098299,77.595768,,0,0,synthetic
+syn0035,Synthetic atm 0035 (Majestic),atm,12.973743,77.570551,,0,0,synthetic
+syn0036,Synthetic hospital 0036 (MG Road),hospital,12.98759,77.611384,3.3,1,1,synthetic
+syn0037,Synthetic atm 0037 (Koramangala),atm,12.945587,77.621715,,0,0,synthetic
+syn0038,Synthetic petrol 0038 (Majestic),petrol,12.978305,77.574466,,1,0,synthetic
+syn0039,Synthetic education 0039 (Majestic),education,12.97572,77.539025,4.8,1,0,synthetic
+syn0040,Synthetic atm 0040 (Koramangala),atm,12.913306,77.61191,,1,0,synthetic
+syn0041,Synthetic atm 0041 (Malleshwaram),atm,12.98758,77.588341,,1,0,synthetic
+syn0042,Synthetic restaurant 0042 (Whitefield),restaurant,12.969809,77.748785,2.9,1,0,synthetic
+syn0043,Synthetic education 0043 (Jayanagar),education,12.923177,77.596533,3.2,0,0,synthetic
+syn0044,Synthetic pharmacy 0044 (Hebbal),pharmacy,13.031459,77.584456,2.5,1,0,synthetic
+syn0045,Synthetic restaurant 0045 (Koramangala),restaurant,12.938037,77.626173,2.8,1,0,synthetic
+syn0046,Synthetic petrol 0046 (Indiranagar),petrol,12.976587,77.653864,,1,0,synthetic
+syn0047,Synthetic atm 0047 (Yelahanka),atm,13.099169,77.580511,,1,0,synthetic
+syn0048,Synthetic restaurant 0048 (Jayanagar),restaurant,12.906371,77.585597,4.9,1,0,synthetic
+syn0049,Synthetic pharmacy 0049 (Banashankari),pharmacy,12.931496,77.559639,3.2,1,0,synthetic
+syn0050,Synthetic atm 0050 (Yelahanka),atm,13.09407,77.604406,,1,0,synthetic
+syn0051,Synthetic restaurant 0051 (Banashankari),restaurant,12.930959,77.531913,2.9,1,0,synthetic
+syn0052,Synthetic pharmacy 0052 (MG Road),pharmacy,13.011909,77.619044,3.4,0,0,synthetic
+syn0053,Synthetic atm 0053 (Hebbal),atm,13.051444,77.582959,,1,0,synthetic
+syn0054,Synthetic emergency 0054 (Yelahanka),emergency,13.104948,77.596193,,1,1,synthetic
+syn0055,Synthetic emergency 0055 (Majestic),emergency,12.958171,77.593718,,1,1,synthetic
+syn0056,Synthetic hospital 0056 (Hebbal),hospital,13.043257,77.608721,4.6,1,0,synthetic
+syn0057,Synthetic education 0057 (Jayanagar),education,12.923297,77.583559,3.8,1,0,synthetic
+syn0058,Synthetic restaurant 0058 (Hebbal),restaurant,13.033568,77.597908,4.2,1,0,synthetic
+syn0059,Synthetic emergency 0059 (MG Road),emergency,12.979187,77.58719,,1,1,synthetic
+syn0060,Synthetic restaurant 0060 (Mysore Road),restaurant,12.920703,77.502546,3.3,1,0,synthetic
+syn0061,Synthetic atm 0061 (Jayanagar),atm,12.92309,77.591549,,0,0,synthetic
+syn0062,Synthetic hospital 0062 (Koramangala),hospital,12.935741,77.633801,2.6,1,0,synthetic
+syn0063,Synthetic emergency 0063 (Majestic),emergency,12.97543,77.57178,,1,1,synthetic
+syn0064,Synthetic petrol 0064 (Banashankari),petrol,12.92868,77.548489,,1,0,synthetic
+syn0065,Synthetic hospital 0065 (Koramangala),hospital,12.901046,77.623115,3.0,1,1,synthetic
+syn0066,Synthetic restaurant 0066 (MG Road),restaurant,12.946647,77.621765,4.3,1,0,synthetic
+syn0067,Synthetic hospital 0067 (Jayanagar),hospital,12.923226,77.606884,3.0,0,1,synthetic
+syn0068,Synthetic atm 0068 (Koramangala),atm,12.936239,77.619714,,1,0,synthetic
+syn0069,Synthetic atm 0069 (Banashankari),atm,12.909245,77.505745,,1,0,synthetic
+syn0070,Synthetic education 0070 (Banashankari),education,12.931897,77.54487,2.9,1,0,synthetic
+syn0071,Synthetic hospital 0071 (Jayanagar),hospital,12.947158,77.572445,3.3,0,1,synthetic
+syn0072,Synthetic restaurant 0072 (Koramangala),restaurant,12.949164,77.637626,4.8,1,0,synthetic
+syn0073,Synthetic pharmacy 0073 (Koramangala),pharmacy,12.933345,77.6172,4.0,0,0,synthetic
+syn0074,Synthetic restaurant 0074 (Malleshwaram),restaurant,13.001436,77.560471,4.2,1,0,synthetic
+syn0075,Synthetic education 0075 (MG Road),education,12.973128,77.620446,4.5,0,0,synthetic
+syn0076,Synthetic petrol 0076 (Whitefield),petrol,12.976447,77.750248,,1,0,synthetic
+syn0077,Synthetic pharmacy 0077 (MG Road),pharmacy,12.981862,77.601427,3.6,1,0,synthetic
+syn0078,Synthetic restaurant 0078 (Hebbal),restaurant,13.036943,77.59241,4.2,1,0,synthetic
+syn0079,Synthetic restaurant 0079 (Jayanagar),restaurant,12.923252,77.607632,4.3,0,0,synthetic
+syn0080,Synthetic emergency 0080 (Jayanagar),emergency,12.926112,77.589464,,1,1,synthetic
+syn0081,Synthetic restaurant 0081 (Hebbal),restaurant,13.036085,77.596874,4.0,1,0,synthetic
+syn0082,Synthetic pharmacy 0082 (Whitefield),pharmacy,12.946355,77.756219,3.1,1,0,synthetic
+syn0083,Synthetic atm 0083 (Majestic),atm,12.993143,77.561126,,1,0,synthetic
+syn0084,Synthetic pharmacy 0084 (Indiranagar),pharmacy,12.984141,77.648712,4.3,1,0,synthetic
+syn0085,Synthetic atm 0085 (MG Road),atm,12.977062,77.605776,,0,0,synthetic
+syn0086,Synthetic hospital 0086 (Mysore Road),hospital,12.924257,77.513319,4.2,1,0,synthetic
+syn0087,Synthetic education 0087 (MG Road),education,12.977415,77.61337,4.9,1,0,synthetic
+syn0088,Synthetic restaurant 0088 (Banashankari),restaurant,12.926267,77.538214,3.3,1,0,synthetic
+syn0089,Synthetic hospital 0089 (MG Road),hospital,12.970267,77.614092,4.5,1,0,synthetic
+syn0090,Synthetic petrol 0090 (Malleshwaram),petrol,13.002659,77.602029,,1,0,synthetic
+syn0091,Synthetic atm 0091 (Malleshwaram),atm,13.009085,77.567076,,1,0,synthetic
+syn0092,Synthetic atm 0092 (Yelahanka),atm,13.109363,77.601207,,1,0,synthetic
+syn0093,Synthetic atm 0093 (Banashankari),atm,12.919187,77.544096,,1,0,synthetic
+syn0094,Synthetic restaurant 0094 (Whitefield),restaurant,12.962339,77.74503,4.1,1,0,synthetic
+syn0095,Synthetic petrol 0095 (MG Road),petrol,12.982894,77.604188,,1,0,synthetic
+syn0096,Synthetic education 0096 (Malleshwaram),education,13.015285,77.574353,3.1,1,0,synthetic
+syn0097,Synthetic restaurant 0097 (MG Road),restaurant,12.997715,77.596225,3.0,1,0,synthetic
+syn0098,Synthetic restaurant 0098 (Yelahanka),restaurant,13.082325,77.598616,4.8,1,0,synthetic
+syn0099,Synthetic restaurant 0099 (Jayanagar),restaurant,12.922839,77.596779,3.0,0,0,synthetic
+syn0100,Synthetic restaurant 0100 (Jayanagar),restaurant,12.91743,77.594294,3.7,0,0,synthetic
+syn0101,Synthetic restaurant 0101 (Electronic City),restaurant,12.836387,77.692325,3.4,0,0,synthetic
+syn0102,Synthetic emergency 0102 (Indiranagar),emergency,12.974271,77.638889,,1,1,synthetic
+syn0103,Synthetic restaurant 0103 (Malleshwaram),restaurant,12.985273,77.571932,2.7,0,0,synthetic
+syn0104,Synthetic atm 0104 (Hebbal),atm,13.028177,77.603128,,1,0,synthetic
+syn0105,Synthetic restaurant 0105 (Electronic City),restaurant,12.826198,77.682771,2.8,1,0,synthetic
+syn0106,Synthetic restaurant 0106 (Majestic),restaurant,12.994729,77.599327,4.2,1,0,synthetic
+syn0107,Synthetic restaurant 0107 (Yelahanka),restaurant,13.090181,77.613505,4.1,1,0,synthetic
+syn0108,Synthetic education 0108 (MG Road),education,13.003749,77.607093,4.9,1,0,synthetic
+syn0109,Synthetic education 0109 (Jayanagar),education,12.923859,77.601595,3.1,1,0,synthetic
+syn0110,Synthetic atm 0110 (Mysore Road),atm,12.936717,77.494311,,1,0,synthetic
+syn0111,Synthetic emergency 0111 (Yelahanka),emergency,13.127065,77.607991,,1,1,synthetic
+syn0112,Synthetic pharmacy 0112 (Electronic City),pharmacy,12.82547,77.652148,4.1,1,0,synthetic
+syn0113,Synthetic pharmacy 0113 (Indiranagar),pharmacy,12.981506,77.641481,3.6,0,0,synthetic
+syn0114,Synthetic emergency 0114 (Malleshwaram),emergency,12.986893,77.560837,,1,1,synthetic
+syn0115,Synthetic petrol 0115 (Hebbal),petrol,13.032759,77.605773,,1,0,synthetic
+syn0116,Synthetic emergency 0116 (Hebbal),emergency,13.031226,77.609188,,1,1,synthetic
+syn0117,Synthetic emergency 0117 (MG Road),emergency,12.961805,77.615994,,1,1,synthetic
+syn0118,Synthetic education 0118 (Jayanagar),education,12.921234,77.595963,3.2,0,0,synthetic
+syn0119,Synthetic pharmacy 0119 (MG Road),pharmacy,12.983572,77.607406,3.0,0,0,synthetic
+syn0120,Synthetic atm 0120 (Koramangala),atm,12.933675,77.622999,,1,0,synthetic
+syn0121,Synthetic education 0121 (Yelahanka),education,13.106296,77.590702,4.8,1,0,synthetic
+syn0122,Synthetic emergency 0122 (Hebbal),emergency,13.038565,77.599951,,1,1,synthetic
+syn0123,Synthetic atm 0123 (Whitefield),atm,12.980518,77.736242,,1,0,synthetic
+syn0124,Synthetic education 0124 (Majestic),education,13.000035,77.577163,4.5,1,0,synthetic
+syn0125,Synthetic education 0125 (MG Road),education,12.970922,77.600815,4.5,0,0,synthetic
+syn0126,Synthetic restaurant 0126 (Mysore Road),restaurant,12.923685,77.498891,2.7,0,0,synthetic
+syn0127,Synthetic restaurant 0127 (Indiranagar),restaurant,12.972458,77.64528,4.4,1,0,synthetic
+syn0128,Synthetic pharmacy 0128 (Koramangala),pharmacy,12.918879,77.621814,4.0,1,0,synthetic
+syn0129,Synthetic restaurant 0129 (Malleshwaram),restaurant,12.991276,77.572471,3.4,1,0,synthetic
+syn0130,Synthetic education 0130 (Whitefield),education,12.952351,77.743307,4.4,1,0,synthetic
+syn0131,Synthetic restaurant 0131 (MG Road),restaurant,12.96666,77.601537,2.6,1,0,synthetic
+syn0132,Synthetic atm 0132 (Mysore Road),atm,12.92679,77.52155,,1,0,synthetic
+syn0133,Synthetic pharmacy 0133 (Banashankari),pharmacy,12.895205,77.597308,3.3,0,0,synthetic
+syn0134,Synthetic restaurant 0134 (Banashankari),restaurant,12.925001,77.545153,4.7,1,0,synthetic
+syn0135,Synthetic atm 0135 (Electronic City),atm,12.829536,77.660973,,1,0,synthetic
+syn0136,Synthetic pharmacy 0136 (MG Road),pharmacy,12.972294,77.62539,2.6,1,0,synthetic
+syn0137,Synthetic atm 0137 (Banashankari),atm,12.938036,77.553711,,1,0,synthetic
+syn0138,Synthetic hospital 0138 (Whitefield),hospital,12.982614,77.747722,3.8,1,1,synthetic
+syn0139,Synthetic restaurant 0139 (Yelahanka),restaurant,13.099696,77.594904,4.1,1,0,synthetic
+syn0140,Synthetic atm 0140 (Yelahanka),atm,13.078793,77.588806,,1,0,synthetic
+syn0141,Synthetic education 0141 (Yelahanka),education,13.098347,77.612013,2.6,1,0,synthetic
+syn0142,Synthetic education 0142 (MG Road),education,12.993073,77.634796,3.4,1,0,synthetic
+syn0143,Synthetic restaurant 0143 (MG Road),restaurant,12.960883,77.605208,3.1,1,0,synthetic
+syn0144,Synthetic restaurant 0144 (Banashankari),restaurant,12.901571,77.523083,3.7,1,0,synthetic
+syn0145,Synthetic atm 0145 (Yelahanka),atm,13.083941,77.5984,,1,0,synthetic
+syn0146,Synthetic petrol 0146 (Whitefield),petrol,12.970012,77.7513,,1,0,synthetic
+syn0147,Synthetic restaurant 0147 (Mysore Road),restaurant,12.955124,77.516246,2.6,1,0,synthetic
+syn0148,Synthetic emergency 0148 (Whitefield),emergency,12.955437,77.756172,,1,1,synthetic
+syn0149,Synthetic restaurant 0149 (Jayanagar),restaurant,12.925187,77.590283,5.0,0,0,synthetic
+syn0150,Synthetic restaurant 0150 (Jayanagar),restaurant,12.920705,77.601048,4.9,1,0,synthetic
+syn0151,Synthetic restaurant 0151 (Hebbal),restaurant,13.025561,77.592909,4.6,0,0,synthetic
+syn0152,Synthetic atm 0152 (Malleshwaram),atm,13.003155,77.564122,,1,0,synthetic
+syn0153,Synthetic restaurant 0153 (Mysore Road),restaurant,12.927189,77.51468,3.9,1,0,synthetic
+syn0154,Synthetic atm 0154 (Jayanagar),atm,12.931921,77.593719,,1,0,synthetic
+syn0155,Synthetic restaurant 0155 (Majestic),restaurant,12.959597,77.582377,3.8,1,0,synthetic
+syn0156,Synthetic emergency 0156 (Whitefield),emergency,12.973727,77.760697,,0,1,synthetic
+syn0157,Synthetic restaurant 0157 (Majestic),restaurant,12.974399,77.553028,3.2,0,0,synthetic
+syn0158,Synthetic pharmacy 0158 (Electronic City),pharmacy,12.841722,77.658789,2.6,1,0,synthetic
+syn0159,Synthetic pharmacy 0159 (Indiranagar),pharmacy,12.97921,77.642059,4.1,1,0,synthetic
+syn0160,Synthetic restaurant 0160 (Mysore Road),restaurant,12.934343,77.484548,4.1,1,0,synthetic
+syn0161,Synthetic petrol 0161 (Yelahanka),petrol,13.08484,77.568435,,1,0,synthetic
+syn0162,Synthetic pharmacy 0162 (Majestic),pharmacy,12.979198,77.560424,4.8,1,0,synthetic
+syn0163,Synthetic restaurant 0163 (Koramangala),restaurant,12.932953,77.609013,3.5,1,0,synthetic
+syn0164,Synthetic education 0164 (Electronic City),education,12.843982,77.659967,3.4,1,0,synthetic
+syn0165,Synthetic restaurant 0165 (Jayanagar),restaurant,12.927191,77.596768,2.7,1,0,synthetic
+syn0166,Synthetic atm 0166 (Yelahanka),atm,13.113167,77.632728,,1,0,synthetic
+syn0167,Synthetic restaurant 0167 (Jayanagar),restaurant,12.905728,77.586178,3.4,0,0,synthetic
+syn0168,Synthetic restaurant 0168 (Malleshwaram),restaurant,13.009737,77.523116,3.6,1,0,synthetic
+syn0169,Synthetic restaurant 0169 (Koramangala),restaurant,12.930699,77.619001,4.2,1,0,synthetic
+syn0170,Synthetic education 0170 (Jayanagar),education,12.925267,77.606799,4.4,1,0,synthetic
+syn0171,Synthetic restaurant 0171 (Majestic),restaurant,12.99717,77.583202,4.4,1,0,synthetic
+syn0172,Synthetic atm 0172 (Whitefield),atm,12.969759,77.75021,,0,0,synthetic
+syn0173,Synthetic hospital 0173 (Banashankari),hospital,12.931877,77.54852,2.5,1,0,synthetic
+syn0174,Synthetic education 0174 (Whitefield),education,12.950556,77.779318,4.2,0,0,synthetic
+syn0175,Synthetic pharmacy 0175 (Yelahanka),pharmacy,13.117841,77.606373,2.8,1,0,synthetic
+syn0176,Synthetic pharmacy 0176 (Majestic),pharmacy,12.977711,77.57206,4.0,1,0,synthetic
+syn0177,Synthetic hospital 0177 (Whitefield),hospital,12.971474,77.745958,4.1,1,0,synthetic
+syn0178,Synthetic pharmacy 0178 (Whitefield),pharmacy,12.939069,77.726294,4.3,1,0,synthetic
+syn0179,Synthetic education 0179 (Indiranagar),education,13.009587,77.652987,2.8,0,0,synthetic
+syn0180,Synthetic atm 0180 (Electronic City),atm,12.822,77.645939,,0,0,synthetic
+syn0181,Synthetic atm 0181 (Mysore Road),atm,12.917374,77.501575,,1,0,synthetic
+syn0182,Synthetic petrol 0182 (Mysore Road),petrol,12.947338,77.508894,,1,0,synthetic
+syn0183,Synthetic education 0183 (Jayanagar),education,12.913991,77.596178,2.9,1,0,synthetic
+syn0184,Synthetic pharmacy 0184 (Hebbal),pharmacy,13.030631,77.601356,4.1,1,0,synthetic
+syn0185,Synthetic atm 0185 (Koramangala),atm,12.988757,77.630098,,1,0,synthetic
+syn0186,Synthetic education 0186 (Electronic City),education,12.840352,77.666417,4.3,1,0,synthetic
+syn0187,Synthetic restaurant 0187 (Jayanagar),restaurant,12.933751,77.607179,4.8,0,0,synthetic
+syn0188,Synthetic emergency 0188 (Banashankari),emergency,12.935438,77.552786,,1,1,synthetic
+syn0189,Synthetic pharmacy 0189 (Indiranagar),pharmacy,12.980222,77.645339,3.8,1,0,synthetic
+syn0190,Synthetic atm 0190 (Malleshwaram),atm,12.994939,77.583159,,1,0,synthetic
+syn0191,Synthetic education 0191 (Hebbal),education,13.057473,77.590571,4.1,1,0,synthetic
+syn0192,Synthetic pharmacy 0192 (Yelahanka),pharmacy,13.097643,77.586838,3.7,0,0,synthetic
+syn0193,Synthetic pharmacy 0193 (MG Road),pharmacy,12.979415,77.605964,3.9,1,0,synthetic
+syn0194,Synthetic restaurant 0194 (Mysore Road),restaurant,12.925279,77.502401,3.8,1,0,synthetic
+syn0195,Synthetic pharmacy 0195 (Indiranagar),pharmacy,12.979815,77.622184,4.8,1,0,synthetic
+syn0196,Synthetic restaurant 0196 (Koramangala),restaurant,12.915504,77.611519,3.4,1,0,synthetic
+syn0197,Synthetic pharmacy 0197 (Hebbal),pharmacy,13.041396,77.617464,4.3,1,0,synthetic
+syn0198,Synthetic restaurant 0198 (Hebbal),restaurant,13.034966,77.616377,4.6,1,0,synthetic
+syn0199,Synthetic pharmacy 0199 (Malleshwaram),pharmacy,13.010795,77.558136,4.2,1,0,synthetic
+syn0200,Synthetic emergency 0200 (Yelahanka),emergency,13.095034,77.598575,,1,1,synthetic
+syn0201,Synthetic education 0201 (Banashankari),education,12.929335,77.548106,2.7,1,0,synthetic
+syn0202,Synthetic pharmacy 0202 (Banashankari),pharmacy,12.918946,77.541392,3.3,1,0,synthetic
+syn0203,Synthetic restaurant 0203 (Yelahanka),restaurant,13.108473,77.593481,3.1,1,0,synthetic
+syn0204,Synthetic atm 0204 (Electronic City),atm,12.842731,77.660785,,0,0,synthetic
+syn0205,Synthetic pharmacy 0205 (Jayanagar),pharmacy,12.930959,77.600969,3.3,1,0,synthetic
+syn0206,Synthetic atm 0206 (Banashankari),atm,12.905063,77.542129,,0,0,synthetic
+syn0207,Synthetic education 0207 (MG Road),education,12.96447,77.577844,4.9,1,0,synthetic
+syn0208,Synthetic petrol 0208 (Mysore Road),petrol,12.931567,77.506997,,1,0,synthetic
+syn0209,Synthetic restaurant 0209 (MG Road),restaurant,12.935789,77.613977,2.7,1,0,synthetic
+syn0210,Synthetic atm 0210 (Koramangala),atm,12.929964,77.605792,,1,0,synthetic
+syn0211,Synthetic education 0211 (Malleshwaram),education,12.988903,77.544503,4.2,0,0,synthetic
+syn0212,Synthetic atm 0212 (Indiranagar),atm,12.978569,77.641238,,1,0,synthetic
+syn0213,Synthetic pharmacy 0213 (Whitefield),pharmacy,12.997144,77.758324,3.7,1,0,synthetic
+syn0214,Synthetic education 0214 (Jayanagar),education,12.925653,77.585428,5.0,0,0,synthetic
+syn0215,Synthetic restaurant 0215 (Malleshwaram),restaurant,12.982991,77.56698,4.1,1,0,synthetic
+syn0216,Synthetic restaurant 0216 (Malleshwaram),restaurant,13.002723,77.566925,4.0,1,0,synthetic
+syn0217,Synthetic pharmacy 0217 (Majestic),pharmacy,12.988974,77.535219,2.6,1,0,synthetic
+syn0218,Synthetic atm 0218 (Whitefield),atm,12.98526,77.758853,,1,0,synthetic
+syn0219,Synthetic petrol 0219 (Malleshwaram),petrol,12.989016,77.562869,,1,0,synthetic
+syn0220,Synthetic restaurant 0220 (Banashankari),restaurant,12.923859,77.551235,3.7,0,0,synthetic
+syn0221,Synthetic hospital 0221 (Malleshwaram),hospital,13.006815,77.547867,3.5,0,1,synthetic
+syn0222,Synthetic education 0222 (Majestic),education,12.999061,77.584417,3.7,1,0,synthetic
+syn0223,Synthetic restaurant 0223 (Whitefield),restaurant,12.972976,77.754259,2.9,0,0,synthetic
+syn0224,Synthetic atm 0224 (Koramangala),atm,12.944431,77.617086,,1,0,synthetic
+syn0225,Synthetic restaurant 0225 (Banashankari),restaurant,12.924869,77.569802,3.7,0,0,synthetic
+syn0226,Synthetic education 0226 (Yelahanka),education,13.103687,77.595631,3.5,1,0,synthetic
+syn0227,Synthetic restaurant 0227 (Koramangala),restaurant,12.916315,77.612345,3.5,0,0,synthetic
+syn0228,Synthetic atm 0228 (Banashankari),atm,12.910762,77.546427,,0,0,synthetic
+syn0229,Synthetic restaurant 0229 (Koramangala),restaurant,12.934609,77.618927,2.7,0,0,synthetic
+syn0230,Synthetic atm 0230 (Electronic City),atm,12.839633,77.643914,,0,0,synthetic
+syn0231,Synthetic restaurant 0231 (Banashankari),restaurant,12.918851,77.545563,4.4,1,0,synthetic
+syn0232,Synthetic restaurant 0232 (Electronic City),restaurant,12.83576,77.651444,3.6,1,0,synthetic
+syn0233,Synthetic restaurant 0233 (Banashankari),restaurant,12.923353,77.537614,3.9,1,0,synthetic
+syn0234,Synthetic restaurant 0234 (Banashankari),restaurant,12.906306,77.567737,2.9,0,0,synthetic
+syn0235,Synthetic restaurant 0235 (Jayanagar),restaurant,12.902755,77.615493,2.6,1,0,synthetic
+syn0236,Synthetic restaurant 0236 (Majestic),restaurant,12.976343,77.573968,3.5,1,0,synthetic
+syn0237,Synthetic petrol 0237 (Indiranagar),petrol,12.975533,77.637907,,1,0,synthetic
+syn0238,Synthetic atm 0238 (Mysore Road),atm,12.959748,77.491416,,0,0,synthetic
+syn0239,Synthetic pharmacy 0239 (Indiranagar),pharmacy,12.966877,77.630849,4.7,1,0,synthetic
+syn0240,Synthetic education 0240 (Koramangala),education,12.952177,77.639858,4.9,1,0,synthetic
+syn0241,Synthetic atm 0241 (Electronic City),atm,12.848274,77.689478,,1,0,synthetic
+syn0242,Synthetic emergency 0242 (Majestic),emergency,12.975049,77.558911,,1,1,synthetic
+syn0243,Synthetic restaurant 0243 (Indiranagar),restaurant,12.976019,77.626057,4.1,1,0,synthetic
+syn0244,Synthetic atm 0244 (Jayanagar),atm,12.937994,77.579929,,1,0,synthetic
+syn0245,Synthetic atm 0245 (MG Road),atm,12.961528,77.585451,,1,0,synthetic
+syn0246,Synthetic restaurant 0246 (Indiranagar),restaurant,12.969679,77.64326,4.0,1,0,synthetic
+syn0247,Synthetic restaurant 0247 (Yelahanka),restaurant,13.12482,77.600584,4.7,0,0,synthetic
+syn0248,Synthetic emergency 0248 (Indiranagar),emergency,12.960064,77.640877,,1,1,synthetic
+syn0249,Synthetic restaurant 0249 (Jayanagar),restaurant,12.904437,77.593994,3.6,1,0,synthetic
+syn0250,Synthetic restaurant 0250 (Jayanagar),restaurant,12.939884,77.597651,3.4,1,0,synthetic
+syn0251,Synthetic atm 0251 (Hebbal),atm,13.059031,77.617308,,1,0,synthetic
+syn0252,Synthetic restaurant 0252 (Indiranagar),restaurant,12.975704,77.64288,2.6,1,0,synthetic
+syn0253,Synthetic emergency 0253 (Malleshwaram),emergency,12.972898,77.569394,,0,1,synthetic
+syn0254,Synthetic atm 0254 (Malleshwaram),atm,13.003368,77.593323,,1,0,synthetic
+syn0255,Synthetic restaurant 0255 (Majestic),restaurant,12.973597,77.574165,4.0,0,0,synthetic
+syn0256,Synthetic education 0256 (Indiranagar),education,12.980286,77.63646,3.1,1,0,synthetic
+syn0257,Synthetic restaurant 0257 (Mysore Road),restaurant,12.925562,77.504012,2.9,1,0,synthetic
+syn0258,Synthetic restaurant 0258 (Koramangala),restaurant,12.932498,77.651384,3.6,1,0,synthetic
+syn0259,Synthetic education 0259 (Majestic),education,12.986224,77.572363,3.7,1,0,synthetic
+syn0260,Synthetic pharmacy 0260 (MG Road),pharmacy,12.974226,77.6083,3.4,1,0,synthetic
+syn0261,Synthetic education 0261 (Jayanagar),education,12.895374,77.586172,4.8,1,0,synthetic
+syn0262,Synthetic restaurant 0262 (Indiranagar),restaurant,12.975837,77.629522,3.0,1,0,synthetic
+syn0263,Synthetic restaurant 0263 (Jayanagar),restaurant,12.903046,77.602852,4.5,1,0,synthetic
+syn0264,Synthetic restaurant 0264 (Hebbal),restaurant,13.019356,77.595514,3.2,1,0,synthetic
+syn0265,Synthetic education 0265 (Jayanagar),education,12.923103,77.568914,4.7,1,0,synthetic
+syn0266,Synthetic atm 0266 (Majestic),atm,12.984699,77.586754,,0,0,synthetic
+syn0267,Synthetic pharmacy 0267 (MG Road),pharmacy,12.967152,77.634899,2.8,0,0,synthetic
+syn0268,Synthetic atm 0268 (Indiranagar),atm,12.969534,77.637143,,0,0,synthetic
+syn0269,Synthetic restaurant 0269 (MG Road),restaurant,12.990141,77.596782,3.6,1,0,synthetic
+syn0270,Synthetic atm 0270 (Koramangala),atm,12.930569,77.664892,,1,0,synthetic
+syn0271,Synthetic atm 0271 (Banashankari),atm,12.925832,77.547437,,1,0,synthetic
+syn0272,Synthetic atm 0272 (MG Road),atm,12.964968,77.60077,,1,0,synthetic
+syn0273,Synthetic restaurant 0273 (Yelahanka),restaurant,13.087842,77.592183,4.2,1,0,synthetic
+syn0274,Synthetic pharmacy 0274 (MG Road),pharmacy,12.966868,77.631951,3.0,1,0,synthetic
+syn0275,Synthetic restaurant 0275 (Jayanagar),restaurant,12.925484,77.593973,4.8,0,0,synthetic
+syn0276,Synthetic emergency 0276 (Malleshwaram),emergency,12.989482,77.555858,,1,1,synthetic
+syn0277,Synthetic hospital 0277 (Whitefield),hospital,12.972159,77.764265,4.4,1,0,synthetic
+syn0278,Synthetic restaurant 0278 (Majestic),restaurant,12.968508,77.568052,4.4,1,0,synthetic
+syn0279,Synthetic emergency 0279 (Malleshwaram),emergency,12.996366,77.563367,,1,1,synthetic
+syn0280,Synthetic pharmacy 0280 (Electronic City),pharmacy,12.825541,77.659466,3.8,0,0,synthetic
+syn0281,Synthetic restaurant 0281 (Hebbal),restaurant,13.048373,77.584593,3.9,1,0,synthetic
+syn0282,Synthetic restaurant 0282 (Hebbal),restaurant,13.030101,77.585019,3.0,1,0,synthetic
+syn0283,Synthetic restaurant 0283 (Whitefield),restaurant,12.975127,77.747603,3.0,0,0,synthetic
+syn0284,Synthetic pharmacy 0284 (Indiranagar),pharmacy,12.980763,77.64329,2.9,1,0,synthetic
+syn0285,Synthetic education 0285 (Yelahanka),education,13.096565,77.61266,2.8,1,0,synthetic
+syn0286,Synthetic hospital 0286 (Jayanagar),hospital,12.918852,77.615106,2.6,1,1,synthetic
+syn0287,Synthetic pharmacy 0287 (Malleshwaram),pharmacy,13.011281,77.571551,4.7,1,0,synthetic
+syn0288,Synthetic hospital 0288 (Malleshwaram),hospital,13.009693,77.558098,4.7,1,1,synthetic
+syn0289,Synthetic atm 0289 (Indiranagar),atm,13.004918,77.634186,,1,0,synthetic
+syn0290,Synthetic petrol 0290 (Whitefield),petrol,12.967878,77.746416,,1,0,synthetic
+syn0291,Synthetic restaurant 0291 (Electronic City),restaurant,12.874719,77.658199,3.4,1,0,synthetic
+syn0292,Synthetic atm 0292 (Whitefield),atm,12.965414,77.762954,,1,0,synthetic
+syn0293,Synthetic education 0293 (Malleshwaram),education,13.013908,77.56947,3.0,1,0,synthetic
+syn0294,Synthetic restaurant 0294 (Malleshwaram),restaurant,13.001892,77.55355,4.8,1,0,synthetic
+syn0295,Synthetic atm 0295 (Banashankari),atm,12.94772,77.551367,,1,0,synthetic
+syn0296,Synthetic hospital 0296 (Indiranagar),hospital,12.977583,77.640314,5.0,1,1,synthetic
+syn0297,Synthetic restaurant 0297 (Banashankari),restaurant,12.926709,77.546126,3.4,1,0,synthetic
+syn0298,Synthetic emergency 0298 (Indiranagar),emergency,12.969788,77.637351,,1,1,synthetic
+syn0299,Synthetic pharmacy 0299 (Mysore Road),pharmacy,12.921495,77.522951,4.7,1,0,synthetic
+syn0300,Synthetic restaurant 0300 (Majestic),restaurant,12.966827,77.550602,4.8,1,0,synthetic
+syn0301,Synthetic restaurant 0301 (Electronic City),restaurant,12.847398,77.659938,4.6,1,0,synthetic
+syn0302,Synthetic emergency 0302 (Malleshwaram),emergency,13.000229,77.571768,,1,1,synthetic
+syn0303,Synthetic restaurant 0303 (Malleshwaram),restaurant,12.980691,77.566381,4.4,1,0,synthetic
+syn0304,Synthetic restaurant 0304 (Majestic),restaurant,12.960256,77.564516,2.7,1,0,synthetic
+syn0305,Synthetic restaurant 0305 (MG Road),restaurant,12.976672,77.60727,4.2,1,0,synthetic
+syn0306,Synthetic atm 0306 (Hebbal),atm,13.036526,77.599379,,0,0,synthetic
+syn0307,Synthetic emergency 0307 (Whitefield),emergency,12.970174,77.79839,,1,1,synthetic
+syn0308,Synthetic restaurant 0308 (Electronic City),restaurant,12.866484,77.657524,4.7,1,0,synthetic
+syn0309,Synthetic pharmacy 0309 (Indiranagar),pharmacy,12.955169,77.633318,5.0,1,0,synthetic
+syn0310,Synthetic atm 0310 (Mysore Road),atm,12.927643,77.448571,,1,0,synthetic
+syn0311,Synthetic restaurant 0311 (Koramangala),restaurant,12.943557,77.634557,4.0,1,0,synthetic
+syn0312,Synthetic atm 0312 (Whitefield),atm,12.97331,77.76103,,1,0,synthetic
+syn0313,Synthetic education 0313 (Hebbal),education,13.005634,77.589689,4.3,1,0,synthetic
+syn0314,Synthetic restaurant 0314 (Mysore Road),restaurant,12.937642,77.498258,3.3,1,0,synthetic
+syn0315,Synthetic emergency 0315 (Whitefield),emergency,13.001093,77.74575,,0,1,synthetic
+syn0316,Synthetic education 0316 (Majestic),education,12.981815,77.569049,2.6,1,0,synthetic
+syn0317,Synthetic pharmacy 0317 (Malleshwaram),pharmacy,13.004813,77.562625,4.9,1,0,synthetic
+syn0318,Synthetic petrol 0318 (Mysore Road),petrol,12.924804,77.517461,,1,0,synthetic
+syn0319,Synthetic petrol 0319 (Koramangala),petrol,12.936016,77.623784,,1,0,synthetic
+syn0320,Synthetic atm 0320 (Banashankari),atm,12.943073,77.547911,,1,0,synthetic
+syn0321,Synthetic atm 0321 (Yelahanka),atm,13.108482,77.631866,,0,0,synthetic
+syn0322,Synthetic atm 0322 (Koramangala),atm,12.942161,77.630693,,1,0,synthetic
+syn0323,Synthetic restaurant 0323 (Hebbal),restaurant,13.036795,77.571943,3.3,1,0,synthetic
+syn0324,Synthetic restaurant 0324 (Hebbal),restaurant,13.035214,77.602428,4.2,1,0,synthetic
+syn0325,Synthetic education 0325 (Indiranagar),education,12.96702,77.647908,4.0,0,0,synthetic
+syn0326,Synthetic restaurant 0326 (Whitefield),restaurant,12.975393,77.752938,3.5,1,0,synthetic
+syn0327,Synthetic pharmacy 0327 (Hebbal),pharmacy,13.034662,77.596726,3.6,1,0,synthetic
+syn0328,Synthetic pharmacy 0328 (Electronic City),pharmacy,12.825568,77.670387,2.6,1,0,synthetic
+syn0329,Synthetic education 0329 (Whitefield),education,12.963522,77.759732,3.8,1,0,synthetic
+syn0330,Synthetic restaurant 0330 (Mysore Road),restaurant,12.932614,77.499532,2.7,1,0,synthetic
+syn0331,Synthetic emergency 0331 (Majestic),emergency,12.974742,77.576564,,1,1,synthetic
+syn0332,Synthetic pharmacy 0332 (Malleshwaram),pharmacy,13.006271,77.572182,2.9,0,0,synthetic
+syn0333,Synthetic restaurant 0333 (Yelahanka),restaurant,13.091186,77.609789,2.8,0,0,synthetic
+syn0334,Synthetic education 0334 (Koramangala),education,12.927879,77.597537,3.1,0,0,synthetic
+syn0335,Synthetic restaurant 0335 (Whitefield),restaurant,12.965026,77.707986,4.9,1,0,synthetic
+syn0336,Synthetic restaurant 0336 (Majestic),restaurant,12.974686,77.570058,3.2,0,0,synthetic
+syn0337,Synthetic atm 0337 (Jayanagar),atm,12.936277,77.607918,,1,0,synthetic
+syn0338,Synthetic restaurant 0338 (Malleshwaram),restaurant,12.985175,77.574487,2.5,1,0,synthetic
+syn0339,Synthetic restaurant 0339 (Yelahanka),restaurant,13.08367,77.571528,4.1,1,0,synthetic
+syn0340,Synthetic pharmacy 0340 (Mysore Road),pharmacy,12.923779,77.498839,4.1,0,0,synthetic
+syn0341,Synthetic atm 0341 (Majestic),atm,12.975354,77.569209,,1,0,synthetic
+syn0342,Synthetic restaurant 0342 (Mysore Road),restaurant,12.920972,77.496543,4.6,1,0,synthetic
+syn0343,Synthetic restaurant 0343 (MG Road),restaurant,12.999083,77.645746,2.9,1,0,synthetic
+syn0344,Synthetic restaurant 0344 (Yelahanka),restaurant,13.100709,77.596297,3.1,0,0,synthetic
+syn0345,Synthetic atm 0345 (Jayanagar),atm,12.923261,77.590881,,0,0,synthetic
+syn0346,Synthetic restaurant 0346 (Jayanagar),restaurant,12.931516,77.586633,3.4,1,0,synthetic
+syn0347,Synthetic restaurant 0347 (Banashankari),restaurant,12.926442,77.543549,4.9,1,0,synthetic
+syn0348,Synthetic restaurant 0348 (Mysore Road),restaurant,12.922864,77.479809,4.7,0,0,synthetic
+syn0349,Synthetic education 0349 (MG Road),education,12.979954,77.615966,2.7,1,0,synthetic
+syn0350,Synthetic atm 0350 (Hebbal),atm,13.048893,77.586007,,1,0,synthetic
+syn0351,Synthetic hospital 0351 (Banashankari),hospital,12.92683,77.546578,3.8,1,1,synthetic
+syn0352,Synthetic restaurant 0352 (Indiranagar),restaurant,12.960292,77.624083,4.1,0,0,synthetic
+syn0353,Synthetic restaurant 0353 (MG Road),restaurant,12.975575,77.615084,3.4,1,0,synthetic
+syn0354,Synthetic petrol 0354 (Yelahanka),petrol,13.100786,77.578383,,1,0,synthetic
+syn0355,Synthetic restaurant 0355 (Electronic City),restaurant,12.85066,77.647032,4.2,1,0,synthetic
+syn0356,Synthetic hospital 0356 (MG Road),hospital,12.972249,77.600215,3.2,1,0,synthetic
+syn0357,Synthetic education 0357 (Banashankari),education,12.933106,77.555006,4.1,0,0,synthetic
+syn0358,Synthetic pharmacy 0358 (Jayanagar),pharmacy,12.924933,77.592714,4.2,0,0,synthetic
+syn0359,Synthetic restaurant 0359 (Hebbal),restaurant,13.037543,77.583239,3.5,1,0,synthetic
+syn0360,Synthetic education 0360 (Yelahanka),education,13.120447,77.605722,4.7,0,0,synthetic
+syn0361,Synthetic restaurant 0361 (Whitefield),restaurant,12.962304,77.75271,2.9,1,0,synthetic
+syn0362,Synthetic pharmacy 0362 (Mysore Road),pharmacy,12.887064,77.491994,2.7,1,0,synthetic
+syn0363,Synthetic education 0363 (Yelahanka),education,13.116327,77.632499,3.9,1,0,synthetic
+syn0364,Synthetic restaurant 0364 (Malleshwaram),restaurant,13.012484,77.560232,4.7,0,0,synthetic
+syn0365,Synthetic hospital 0365 (Jayanagar),hospital,12.916823,77.598896,4.9,1,0,synthetic
+syn0366,Synthetic restaurant 0366 (Jayanagar),restaurant,12.924536,77.589649,3.0,1,0,synthetic
+syn0367,Synthetic atm 0367 (Jayanagar),atm,12.923654,77.596305,,1,0,synthetic
+syn0368,Synthetic petrol 0368 (Whitefield),petrol,12.970101,77.749212,,1,0,synthetic
+syn0369,Synthetic atm 0369 (Koramangala),atm,12.924027,77.62529,,1,0,synthetic
+syn0370,Synthetic education 0370 (Mysore Road),education,12.926691,77.504456,3.4,1,0,synthetic
+syn0371,Synthetic education 0371 (Malleshwaram),education,13.012977,77.56721,3.3,1,0,synthetic
+syn0372,Synthetic pharmacy 0372 (MG Road),pharmacy,12.973127,77.599935,2.7,1,0,synthetic
+syn0373,Synthetic atm 0373 (Electronic City),atm,12.834315,77.648657,,0,0,synthetic
+syn0374,Synthetic restaurant 0374 (Indiranagar),restaurant,12.988656,77.656285,3.5,0,0,synthetic
+syn0375,Synthetic pharmacy 0375 (Indiranagar),pharmacy,12.945887,77.63617,3.4,0,0,synthetic
+syn0376,Synthetic petrol 0376 (MG Road),petrol,12.96834,77.601223,,1,0,synthetic
+syn0377,Synthetic pharmacy 0377 (Majestic),pharmacy,12.968716,77.581667,3.8,0,0,synthetic
+syn0378,Synthetic petrol 0378 (Malleshwaram),petrol,13.001266,77.547606,,1,0,synthetic
+syn0379,Synthetic atm 0379 (Whitefield),atm,12.968093,77.747517,,1,0,synthetic
+syn0380,Synthetic restaurant 0380 (Banashankari),restaurant,12.913099,77.493121,4.2,1,0,synthetic
+syn0381,Synthetic hospital 0381 (Banashankari),hospital,12.89811,77.544965,3.4,0,1,synthetic
+syn0382,Synthetic petrol 0382 (Indiranagar),petrol,12.977102,77.634658,,1,0,synthetic
+syn0383,Synthetic pharmacy 0383 (Koramangala),pharmacy,12.944951,77.60075,5.0,0,0,synthetic
+syn0384,Synthetic atm 0384 (Banashankari),atm,12.926024,77.551027,,0,0,synthetic
+syn0385,Synthetic education 0385 (Mysore Road),education,12.959245,77.474728,3.8,1,0,synthetic
+syn0386,Synthetic atm 0386 (Hebbal),atm,13.048608,77.600142,,1,0,synthetic
+syn0387,Synthetic pharmacy 0387 (Koramangala),pharmacy,12.93273,77.621797,3.1,0,0,synthetic
+syn0388,Synthetic pharmacy 0388 (Majestic),pharmacy,12.968429,77.56027,4.6,1,0,synthetic
+syn0389,Synthetic atm 0389 (Yelahanka),atm,13.100967,77.617133,,1,0,synthetic
+syn0390,Synthetic atm 0390 (Koramangala),atm,12.937622,77.629834,,0,0,synthetic
+syn0391,Synthetic restaurant 0391 (Yelahanka),restaurant,13.119294,77.587123,3.4,0,0,synthetic
+syn0392,Synthetic restaurant 0392 (Majestic),restaurant,12.976566,77.572079,4.8,1,0,synthetic
+syn0393,Synthetic restaurant 0393 (MG Road),restaurant,12.949635,77.608408,3.4,1,0,synthetic
+syn0394,Synthetic pharmacy 0394 (Whitefield),pharmacy,12.981132,77.707263,4.0,1,0,synthetic
+syn0395,Synthetic pharmacy 0395 (Mysore Road),pharmacy,12.91525,77.497839,3.5,1,0,synthetic
+syn0396,Synthetic atm 0396 (Majestic),atm,12.962043,77.566752,,1,0,synthetic
+syn0397,Synthetic pharmacy 0397 (Majestic),pharmacy,12.970023,77.559263,3.6,1,0,synthetic
+syn0398,Synthetic atm 0398 (Jayanagar),atm,12.915586,77.580586,,1,0,synthetic
+syn0399,Synthetic atm 0399 (Mysore Road),atm,12.92627,77.489239,,1,0,synthetic
+syn0400,Synthetic hospital 0400 (Yelahanka),hospital,13.115038,77.592841,2.8,1,1,synthetic
+syn0401,Synthetic hospital 0401 (Hebbal),hospital,13.04928,77.607569,3.8,1,0,synthetic
+syn0402,Synthetic education 0402 (Hebbal),education,13.017265,77.60698,2.8,0,0,synthetic
+syn0403,Synthetic education 0403 (Whitefield),education,12.966593,77.752188,2.7,1,0,synthetic
+syn0404,Synthetic education 0404 (Mysore Road),education,12.93752,77.505224,2.8,0,0,synthetic
+syn0405,Synthetic restaurant 0405 (Jayanagar),restaurant,12.923625,77.591905,3.7,1,0,synthetic
+syn0406,Synthetic restaurant 0406 (Majestic),restaurant,12.968156,77.572963,3.2,1,0,synthetic
+syn0407,Synthetic emergency 0407 (Koramangala),emergency,12.949048,77.623642,,1,1,synthetic
+syn0408,Synthetic restaurant 0408 (Koramangala),restaurant,12.936492,77.624261,3.2,1,0,synthetic
+syn0409,Synthetic restaurant 0409 (MG Road),restaurant,12.974156,77.611501,3.9,1,0,synthetic
+syn0410,Synthetic restaurant 0410 (Mysore Road),restaurant,12.918445,77.488806,2.6,1,0,synthetic
+syn0411,Synthetic petrol 0411 (Indiranagar),petrol,13.002184,77.640901,,1,0,synthetic
+syn0412,Synthetic pharmacy 0412 (Majestic),pharmacy,12.977854,77.581182,5.0,1,0,synthetic
+syn0413,Synthetic atm 0413 (Yelahanka),atm,13.104301,77.598741,,1,0,synthetic
+syn0414,Synthetic restaurant 0414 (Malleshwaram),restaurant,12.999365,77.560897,4.1,1,0,synthetic
+syn0415,Synthetic education 0415 (Mysore Road),education,12.925086,77.494543,4.7,0,0,synthetic
+syn0416,Synthetic restaurant 0416 (Yelahanka),restaurant,13.08616,77.607029,3.3,0,0,synthetic
+syn0417,Synthetic education 0417 (Mysore Road),education,12.928515,77.49314,4.8,1,0,synthetic
+syn0418,Synthetic atm 0418 (MG Road),atm,12.984813,77.608156,,1,0,synthetic
+syn0419,Synthetic pharmacy 0419 (Indiranagar),pharmacy,12.972471,77.649923,3.4,1,0,synthetic
+syn0420,Synthetic atm 0420 (Banashankari),atm,12.929351,77.543382,,0,0,synthetic
+syn0421,Synthetic emergency 0421 (Jayanagar),emergency,12.939783,77.587857,,1,1,synthetic
+syn0422,Synthetic petrol 0422 (Yelahanka),petrol,13.101161,77.595481,,1,0,synthetic
+syn0423,Synthetic restaurant 0423 (Yelahanka),restaurant,13.07901,77.612522,4.1,0,0,synthetic
+syn0424,Synthetic restaurant 0424 (MG Road),restaurant,12.989765,77.613155,2.6,0,0,synthetic
+syn0425,Synthetic hospital 0425 (Banashankari),hospital,12.907609,77.552979,3.7,1,1,synthetic
+syn0426,Synthetic restaurant 0426 (Electronic City),restaurant,12.851848,77.66606,3.4,0,0,synthetic
+syn0427,Synthetic education 0427 (Electronic City),education,12.850789,77.659148,4.5,1,0,synthetic
+syn0428,Synthetic pharmacy 0428 (Majestic),pharmacy,12.970629,77.565252,3.2,1,0,synthetic
+syn0429,Synthetic emergency 0429 (Electronic City),emergency,12.855979,77.637897,,1,1,synthetic
+syn0430,Synthetic atm 0430 (Malleshwaram),atm,12.98663,77.585589,,1,0,synthetic
+syn0431,Synthetic hospital 0431 (Hebbal),hospital,13.043236,77.59599,4.2,0,1,synthetic
+syn0432,Synthetic petrol 0432 (Indiranagar),petrol,12.998675,77.634841,,0,0,synthetic
+syn0433,Synthetic restaurant 0433 (Indiranagar),restaurant,12.978561,77.640387,4.7,0,0,synthetic
+syn0434,Synthetic pharmacy 0434 (Banashankari),pharmacy,12.918323,77.540632,3.1,1,0,synthetic
+syn0435,Synthetic restaurant 0435 (Whitefield),restaurant,12.960844,77.751195,3.8,1,0,synthetic
+syn0436,Synthetic restaurant 0436 (Yelahanka),restaurant,13.119472,77.620766,3.8,1,0,synthetic
+syn0437,Synthetic restaurant 0437 (Yelahanka),restaurant,13.102947,77.601202,3.5,0,0,synthetic
+syn0438,Synthetic education 0438 (Jayanagar),education,12.930798,77.59612,4.6,1,0,synthetic
+syn0439,Synthetic petrol 0439 (Majestic),petrol,12.993456,77.613782,,1,0,synthetic
+syn0440,Synthetic education 0440 (Hebbal),education,13.043821,77.598606,4.7,1,0,synthetic
+syn0441,Synthetic emergency 0441 (Hebbal),emergency,13.041803,77.607051,,1,1,synthetic
+syn0442,Synthetic atm 0442 (Whitefield),atm,12.97521,77.719137,,1,0,synthetic
+syn0443,Synthetic restaurant 0443 (Majestic),restaurant,12.954557,77.582418,4.3,1,0,synthetic
+syn0444,Synthetic pharmacy 0444 (Electronic City),pharmacy,12.86405,77.677253,3.4,1,0,synthetic
+syn0445,Synthetic petrol 0445 (Indiranagar),petrol,12.97901,77.652348,,1,0,synthetic
+syn0446,Synthetic atm 0446 (Electronic City),atm,12.831739,77.67882,,1,0,synthetic
+syn0447,Synthetic atm 0447 (Indiranagar),atm,12.983727,77.636437,,0,0,synthetic
+syn0448,Synthetic atm 0448 (Yelahanka),atm,13.100475,77.596954,,1,0,synthetic
+syn0449,Synthetic hospital 0449 (Banashankari),hospital,12.914294,77.575923,3.5,1,0,synthetic
+syn0450,Synthetic education 0450 (Malleshwaram),education,12.996069,77.562431,3.3,1,0,synthetic
+syn0451,Synthetic education 0451 (Hebbal),education,13.035446,77.595916,2.6,1,0,synthetic
+syn0452,Synthetic emergency 0452 (Koramangala),emergency,12.933039,77.618734,,1,1,synthetic
+syn0453,Synthetic pharmacy 0453 (Mysore Road),pharmacy,12.944755,77.530796,3.3,1,0,synthetic
+syn0454,Synthetic restaurant 0454 (Majestic),restaurant,12.997238,77.573939,3.7,0,0,synthetic
+syn0455,Synthetic hospital 0455 (Indiranagar),hospital,13.005103,77.651198,4.1,0,1,synthetic
+syn0456,Synthetic atm 0456 (Banashankari),atm,12.890142,77.558672,,0,0,synthetic
+syn0457,Synthetic atm 0457 (Banashankari),atm,12.916044,77.537401,,1,0,synthetic
+syn0458,Synthetic emergency 0458 (MG Road),emergency,12.98801,77.609814,,1,1,synthetic
+syn0459,Synthetic education 0459 (Majestic),education,12.980315,77.579574,4.7,0,0,synthetic
+syn0460,Synthetic atm 0460 (Yelahanka),atm,13.097518,77.603951,,1,0,synthetic
+syn0461,Synthetic restaurant 0461 (Electronic City),restaurant,12.833471,77.629593,4.6,0,0,synthetic
+syn0462,Synthetic restaurant 0462 (Hebbal),restaurant,13.024822,77.613197,3.9,1,0,synthetic
+syn0463,Synthetic emergency 0463 (Majestic),emergency,12.991816,77.568038,,1,1,synthetic
+syn0464,Synthetic restaurant 0464 (Mysore Road),restaurant,12.937055,77.505962,2.7,1,0,synthetic
+syn0465,Synthetic pharmacy 0465 (Indiranagar),pharmacy,12.966031,77.627578,4.0,1,0,synthetic
+syn0466,Synthetic hospital 0466 (Mysore Road),hospital,12.92881,77.497325,4.0,1,1,synthetic
+syn0467,Synthetic atm 0467 (Mysore Road),atm,12.920744,77.498231,,1,0,synthetic
+syn0468,Synthetic atm 0468 (Malleshwaram),atm,12.989751,77.563521,,0,0,synthetic
+syn0469,Synthetic restaurant 0469 (Malleshwaram),restaurant,13.000434,77.538917,3.0,1,0,synthetic
+syn0470,Synthetic restaurant 0470 (Hebbal),restaurant,13.049003,77.600629,4.4,1,0,synthetic
+syn0471,Synthetic hospital 0471 (Hebbal),hospital,13.034949,77.618355,3.2,0,0,synthetic
+syn0472,Synthetic education 0472 (Hebbal),education,13.042671,77.599878,3.3,1,0,synthetic
+syn0473,Synthetic atm 0473 (Electronic City),atm,12.833425,77.657697,,1,0,synthetic
+syn0474,Synthetic emergency 0474 (MG Road),emergency,12.976481,77.606616,,1,1,synthetic
+syn0475,Synthetic restaurant 0475 (Majestic),restaurant,12.971024,77.572571,4.6,1,0,synthetic
+syn0476,Synthetic restaurant 0476 (Banashankari),restaurant,12.909578,77.557113,4.1,1,0,synthetic
+syn0477,Synthetic education 0477 (Koramangala),education,12.935004,77.624439,2.9,1,0,synthetic
+syn0478,Synthetic emergency 0478 (Koramangala),emergency,12.914182,77.611623,,1,1,synthetic
+syn0479,Synthetic education 0479 (Koramangala),education,12.932094,77.622461,3.8,1,0,synthetic
+syn0480,Synthetic emergency 0480 (Electronic City),emergency,12.838811,77.659071,,1,1,synthetic
+syn0481,Synthetic education 0481 (Indiranagar),education,12.977963,77.622192,4.8,1,0,synthetic
+syn0482,Synthetic restaurant 0482 (Mysore Road),restaurant,12.914353,77.484869,3.4,0,0,synthetic
+syn0483,Synthetic restaurant 0483 (Majestic),restaurant,12.972832,77.571763,4.4,1,0,synthetic
+syn0484,Synthetic restaurant 0484 (Indiranagar),restaurant,12.9676,77.630743,3.0,1,0,synthetic
+syn0485,Synthetic pharmacy 0485 (Whitefield),pharmacy,12.972676,77.745779,2.8,1,0,synthetic
+syn0486,Synthetic education 0486 (Hebbal),education,13.038035,77.623489,3.6,1,0,synthetic
+syn0487,Synthetic education 0487 (Electronic City),education,12.833545,77.658877,4.1,1,0,synthetic
+syn0488,Synthetic hospital 0488 (Indiranagar),hospital,12.991621,77.626995,3.1,1,1,synthetic
+syn0489,Synthetic restaurant 0489 (Jayanagar),restaurant,12.933946,77.578328,3.7,1,0,synthetic
+syn0490,Synthetic pharmacy 0490 (Indiranagar),pharmacy,12.977604,77.641978,4.4,1,0,synthetic
+syn0491,Synthetic education 0491 (Malleshwaram),education,12.991857,77.558176,3.2,1,0,synthetic
+syn0492,Synthetic petrol 0492 (MG Road),petrol,12.973477,77.608494,,1,0,synthetic
+syn0493,Synthetic atm 0493 (Yelahanka),atm,13.087259,77.610137,,1,0,synthetic
+syn0494,Synthetic atm 0494 (Indiranagar),atm,13.003302,77.646017,,1,0,synthetic
+syn0495,Synthetic atm 0495 (Jayanagar),atm,12.956054,77.599203,,0,0,synthetic
+syn0496,Synthetic atm 0496 (Yelahanka),atm,13.11442,77.581564,,1,0,synthetic
+syn0497,Synthetic restaurant 0497 (Koramangala),restaurant,12.937955,77.602295,4.4,1,0,synthetic
+syn0498,Synthetic atm 0498 (Malleshwaram),atm,12.98194,77.576896,,1,0,synthetic
+syn0499,Synthetic atm 0499 (Electronic City),atm,12.835911,77.664459,,1,0,synthetic
+syn0500,Synthetic atm 0500 (Jayanagar),atm,12.917273,77.617845,,1,0,synthetic
+syn0501,Synthetic pharmacy 0501 (Yelahanka),pharmacy,13.124829,77.608291,4.3,1,0,synthetic
+syn0502,Synthetic restaurant 0502 (Banashankari),restaurant,12.934863,77.534051,3.4,1,0,synthetic
+syn0503,Synthetic atm 0503 (Malleshwaram),atm,13.018885,77.546653,,1,0,synthetic
+syn0504,Synthetic atm 0504 (Mysore Road),atm,12.928375,77.508699,,1,0,synthetic
+syn0505,Synthetic atm 0505 (Mysore Road),atm,12.953301,77.512569,,1,0,synthetic
+syn0506,Synthetic restaurant 0506 (Jayanagar),restaurant,12.940948,77.594529,4.5,1,0,synthetic
+syn0507,Synthetic emergency 0507 (Banashankari),emergency,12.918676,77.577405,,0,1,synthetic
+syn0508,Synthetic pharmacy 0508 (Koramangala),pharmacy,12.930211,77.638744,3.8,1,0,synthetic
+syn0509,Synthetic restaurant 0509 (Koramangala),restaurant,12.935418,77.62519,4.0,0,0,synthetic
+syn0510,Synthetic atm 0510 (Banashankari),atm,12.927909,77.537544,,1,0,synthetic
+syn0511,Synthetic atm 0511 (Electronic City),atm,12.879428,77.684628,,1,0,synthetic
+syn0512,Synthetic restaurant 0512 (Yelahanka),restaurant,13.102075,77.595189,4.6,1,0,synthetic
+syn0513,Synthetic petrol 0513 (Banashankari),petrol,12.914014,77.54412,,1,0,synthetic
+syn0514,Synthetic petrol 0514 (Whitefield),petrol,12.977744,77.733305,,1,0,synthetic
+syn0515,Synthetic hospital 0515 (Banashankari),hospital,12.926099,77.547204,3.4,1,0,synthetic
+syn0516,Synthetic restaurant 0516 (Mysore Road),restaurant,12.928037,77.482717,3.4,1,0,synthetic
+syn0517,Synthetic restaurant 0517 (Hebbal),restaurant,13.059156,77.578413,5.0,1,0,synthetic
+syn0518,Synthetic education 0518 (Banashankari),education,12.915241,77.559389,4.1,0,0,synthetic
+syn0519,Synthetic pharmacy 0519 (Koramangala),pharmacy,12.95108,77.635811,3.2,1,0,synthetic
+syn0520,Synthetic pharmacy 0520 (Majestic),pharmacy,12.979866,77.573002,4.5,0,0,synthetic
+syn0521,Synthetic education 0521 (Yelahanka),education,13.077633,77.61519,4.0,1,0,synthetic
+syn0522,Synthetic emergency 0522 (Malleshwaram),emergency,13.010585,77.559311,,0,1,synthetic
+syn0523,Synthetic hospital 0523 (Whitefield),hospital,12.978486,77.748307,4.1,1,1,synthetic
+syn0524,Synthetic pharmacy 0524 (Yelahanka),pharmacy,13.099953,77.597748,4.2,0,0,synthetic
+syn0525,Synthetic hospital 0525 (Yelahanka),hospital,13.103306,77.598455,2.8,1,1,synthetic
+syn0526,Synthetic education 0526 (Hebbal),education,13.011305,77.579676,4.6,1,0,synthetic
+syn0527,Synthetic restaurant 0527 (Mysore Road),restaurant,12.918372,77.49477,3.2,1,0,synthetic
+syn0528,Synthetic pharmacy 0528 (Jayanagar),pharmacy,12.921102,77.589609,3.1,1,0,synthetic
+syn0529,Synthetic restaurant 0529 (Whitefield),restaurant,12.967021,77.742358,4.0,1,0,synthetic
+syn0530,Synthetic pharmacy 0530 (Whitefield),pharmacy,12.966085,77.746373,3.0,1,0,synthetic
+syn0531,Synthetic education 0531 (MG Road),education,12.986706,77.598319,4.7,1,0,synthetic
+syn0532,Synthetic restaurant 0532 (Mysore Road),restaurant,12.920728,77.489558,3.8,0,0,synthetic
+syn0533,Synthetic education 0533 (Whitefield),education,12.941579,77.764923,2.7,1,0,synthetic
+syn0534,Synthetic atm 0534 (MG Road),atm,12.982099,77.627628,,1,0,synthetic
+syn0535,Synthetic restaurant 0535 (Whitefield),restaurant,12.965455,77.758093,3.0,1,0,synthetic
+syn0536,Synthetic restaurant 0536 (Yelahanka),restaurant,13.060371,77.582618,3.5,1,0,synthetic
+syn0537,Synthetic atm 0537 (Banashankari),atm,12.928234,77.534823,,1,0,synthetic
+syn0538,Synthetic education 0538 (Banashankari),education,12.930186,77.552678,4.5,1,0,synthetic
+syn0539,Synthetic atm 0539 (Yelahanka),atm,13.100566,77.596938,,1,0,synthetic
+syn0540,Synthetic atm 0540 (Electronic City),atm,12.838764,77.668099,,1,0,synthetic
+syn0541,Synthetic restaurant 0541 (Majestic),restaurant,12.978422,77.568633,3.7,1,0,synthetic
+syn0542,Synthetic hospital 0542 (Hebbal),hospital,13.035548,77.604496,4.6,0,0,synthetic
+syn0543,Synthetic restaurant 0543 (Electronic City),restaurant,12.838761,77.652788,3.3,1,0,synthetic
+syn0544,Synthetic restaurant 0544 (Whitefield),restaurant,12.964553,77.746069,4.3,1,0,synthetic
+syn0545,Synthetic pharmacy 0545 (Hebbal),pharmacy,13.05211,77.620796,3.0,1,0,synthetic
+syn0546,Synthetic atm 0546 (Majestic),atm,12.9714,77.555735,,0,0,synthetic
+syn0547,Synthetic pharmacy 0547 (Yelahanka),pharmacy,13.100009,77.595849,3.3,1,0,synthetic
+syn0548,Synthetic restaurant 0548 (Indiranagar),restaurant,12.978275,77.640368,3.8,1,0,synthetic
+syn0549,Synthetic restaurant 0549 (Mysore Road),restaurant,12.926442,77.453484,4.8,1,0,synthetic
+syn0550,Synthetic pharmacy 0550 (Yelahanka),pharmacy,13.108985,77.614836,3.6,1,0,synthetic
+syn0551,Synthetic atm 0551 (Whitefield),atm,13.003953,77.710383,,1,0,synthetic
+syn0552,Synthetic atm 0552 (Electronic City),atm,12.836969,77.664529,,1,0,synthetic
+syn0553,Synthetic atm 0553 (Majestic),atm,12.976832,77.571863,,1,0,synthetic
+syn0554,Synthetic emergency 0554 (MG Road),emergency,12.993753,77.637593,,1,1,synthetic
+syn0555,Synthetic restaurant 0555 (Banashankari),restaurant,12.922774,77.570926,3.3,1,0,synthetic
+syn0556,Synthetic atm 0556 (Electronic City),atm,12.844669,77.65601,,1,0,synthetic
+syn0557,Synthetic restaurant 0557 (MG Road),restaurant,12.970258,77.602797,4.1,1,0,synthetic
+syn0558,Synthetic education 0558 (Banashankari),education,12.925507,77.550221,2.6,1,0,synthetic
+syn0559,Synthetic restaurant 0559 (Banashankari),restaurant,12.913826,77.546364,4.6,1,0,synthetic
+syn0560,Synthetic restaurant 0560 (Hebbal),restaurant,13.030526,77.60164,3.1,1,0,synthetic
+syn0561,Synthetic petrol 0561 (Majestic),petrol,12.967617,77.577295,,0,0,synthetic
+syn0562,Synthetic restaurant 0562 (Banashankari),restaurant,12.911976,77.5388,5.0,0,0,synthetic
+syn0563,Synthetic restaurant 0563 (Majestic),restaurant,12.96508,77.558521,3.5,1,0,synthetic
+syn0564,Synthetic emergency 0564 (Banashankari),emergency,12.941537,77.558068,,1,1,synthetic
+syn0565,Synthetic restaurant 0565 (Electronic City),restaurant,12.810606,77.664602,4.1,1,0,synthetic
+syn0566,Synthetic education 0566 (Yelahanka),education,13.114735,77.602651,4.5,1,0,synthetic
+syn0567,Synthetic pharmacy 0567 (Banashankari),pharmacy,12.921461,77.536568,3.6,1,0,synthetic
+syn0568,Synthetic atm 0568 (Koramangala),atm,12.958476,77.606873,,1,0,synthetic
+syn0569,Synthetic pharmacy 0569 (MG Road),pharmacy,12.996954,77.583407,4.8,1,0,synthetic
+syn0570,Synthetic education 0570 (Yelahanka),education,13.105238,77.601898,2.5,1,0,synthetic
+syn0571,Synthetic education 0571 (Banashankari),education,12.945028,77.548001,3.0,1,0,synthetic
+syn0572,Synthetic restaurant 0572 (Koramangala),restaurant,12.945729,77.610776,3.9,1,0,synthetic
+syn0573,Synthetic hospital 0573 (Malleshwaram),hospital,13.020134,77.546868,3.8,1,0,synthetic
+syn0574,Synthetic restaurant 0574 (Malleshwaram),restaurant,12.960807,77.555394,3.0,0,0,synthetic
+syn0575,Synthetic restaurant 0575 (Hebbal),restaurant,13.038608,77.605344,3.7,0,0,synthetic
+syn0576,Synthetic education 0576 (Mysore Road),education,12.912216,77.514225,2.6,1,0,synthetic
+syn0577,Synthetic petrol 0577 (Koramangala),petrol,12.941792,77.632889,,0,0,synthetic
+syn0578,Synthetic restaurant 0578 (Mysore Road),restaurant,12.921137,77.499799,4.0,1,0,synthetic
+syn0579,Synthetic education 0579 (Yelahanka),education,13.100709,77.596295,4.9,1,0,synthetic
+syn0580,Synthetic education 0580 (Hebbal),education,13.017435,77.629315,3.8,1,0,synthetic
+syn0581,Synthetic education 0581 (Indiranagar),education,12.95656,77.643083,2.6,1,0,synthetic
+syn0582,Synthetic atm 0582 (Whitefield),atm,12.973435,77.759406,,0,0,synthetic
+syn0583,Synthetic petrol 0583 (Indiranagar),petrol,12.977279,77.64044,,1,0,synthetic
+syn0584,Synthetic restaurant 0584 (Majestic),restaurant,12.983726,77.567671,4.5,1,0,synthetic
+syn0585,Synthetic restaurant 0585 (Majestic),restaurant,12.981599,77.58494,4.1,1,0,synthetic
+syn0586,Synthetic restaurant 0586 (Electronic City),restaurant,12.844736,77.658372,4.4,1,0,synthetic
+syn0587,Synthetic restaurant 0587 (Malleshwaram),restaurant,12.985302,77.563961,4.3,1,0,synthetic
+syn0588,Synthetic petrol 0588 (Mysore Road),petrol,12.891666,77.473536,,1,0,synthetic
+syn0589,Synthetic restaurant 0589 (Banashankari),restaurant,12.925322,77.539723,3.8,1,0,synthetic
+syn0590,Synthetic pharmacy 0590 (Majestic),pharmacy,12.959955,77.577397,3.2,1,0,synthetic
+syn0591,Synthetic petrol 0591 (Hebbal),petrol,13.028476,77.588807,,1,0,synthetic
+syn0592,Synthetic pharmacy 0592 (Whitefield),pharmacy,12.970686,77.751075,4.8,0,0,synthetic
+syn0593,Synthetic restaurant 0593 (MG Road),restaurant,12.969206,77.594304,4.7,1,0,synthetic
+syn0594,Synthetic atm 0594 (Yelahanka),atm,13.118837,77.587235,,1,0,synthetic
+syn0595,Synthetic education 0595 (Hebbal),education,13.035023,77.588738,2.9,1,0,synthetic
+syn0596,Synthetic restaurant 0596 (Hebbal),restaurant,13.044424,77.59417,2.8,0,0,synthetic
+syn0597,Synthetic emergency 0597 (Koramangala),emergency,12.944645,77.633003,,1,1,synthetic
+syn0598,Synthetic petrol 0598 (Indiranagar),petrol,12.979,77.640301,,0,0,synthetic
+syn0599,Synthetic pharmacy 0599 (Majestic),pharmacy,12.985437,77.582438,4.4,1,0,synthetic
+syn0600,Synthetic restaurant 0600 (Banashankari),restaurant,12.938245,77.510657,4.1,1,0,synthetic
+syn0601,Synthetic restaurant 0601 (Hebbal),restaurant,13.045048,77.631234,4.0,0,0,synthetic
+syn0602,Synthetic atm 0602 (Whitefield),atm,12.959137,77.773612,,1,0,synthetic
+syn0603,Synthetic restaurant 0603 (MG Road),restaurant,12.977746,77.604702,2.9,1,0,synthetic
+syn0604,Synthetic hospital 0604 (MG Road),hospital,12.987089,77.608723,4.2,1,1,synthetic
+syn0605,Synthetic restaurant 0605 (Whitefield),restaurant,12.945163,77.735372,4.1,1,0,synthetic
+syn0606,Synthetic restaurant 0606 (Yelahanka),restaurant,13.102786,77.591381,3.9,0,0,synthetic
+syn0607,Synthetic pharmacy 0607 (Yelahanka),pharmacy,13.103528,77.600731,4.4,1,0,synthetic
+syn0608,Synthetic education 0608 (Koramangala),education,12.93536,77.624759,3.3,1,0,synthetic
+syn0609,Synthetic atm 0609 (Yelahanka),atm,13.100239,77.577615,,1,0,synthetic
+syn0610,Synthetic restaurant 0610 (Mysore Road),restaurant,12.924854,77.505838,2.8,1,0,synthetic
+syn0611,Synthetic pharmacy 0611 (Yelahanka),pharmacy,13.102142,77.596321,4.7,0,0,synthetic
+syn0612,Synthetic hospital 0612 (Yelahanka),hospital,13.085056,77.606227,3.9,1,1,synthetic
+syn0613,Synthetic restaurant 0613 (Indiranagar),restaurant,12.97933,77.678672,3.8,1,0,synthetic
+syn0614,Synthetic education 0614 (Hebbal),education,13.04166,77.603999,4.4,1,0,synthetic
+syn0615,Synthetic restaurant 0615 (Yelahanka),restaurant,13.110487,77.599734,4.2,1,0,synthetic
+syn0616,Synthetic atm 0616 (Indiranagar),atm,12.968173,77.635237,,1,0,synthetic
+syn0617,Synthetic education 0617 (Mysore Road),education,12.922901,77.511739,3.4,1,0,synthetic
+syn0618,Synthetic restaurant 0618 (Hebbal),restaurant,13.022341,77.565885,3.6,1,0,synthetic
+syn0619,Synthetic education 0619 (Malleshwaram),education,12.984102,77.573936,3.4,1,0,synthetic
+syn0620,Synthetic atm 0620 (Banashankari),atm,12.92461,77.512194,,1,0,synthetic
+syn0621,Synthetic atm 0621 (Hebbal),atm,13.035316,77.597087,,0,0,synthetic
+syn0622,Synthetic pharmacy 0622 (Hebbal),pharmacy,13.040614,77.602176,4.3,1,0,synthetic
+syn0623,Synthetic hospital 0623 (Banashankari),hospital,12.92603,77.549449,4.3,1,0,synthetic
+syn0624,Synthetic atm 0624 (Electronic City),atm,12.83612,77.661,,1,0,synthetic
+syn0625,Synthetic pharmacy 0625 (Koramangala),pharmacy,12.932656,77.628962,3.2,1,0,synthetic
+syn0626,Synthetic hospital 0626 (Electronic City),hospital,12.885973,77.667248,2.7,1,1,synthetic
+syn0627,Synthetic atm 0627 (Indiranagar),atm,12.962387,77.666515,,1,0,synthetic
+syn0628,Synthetic emergency 0628 (Majestic),emergency,12.981471,77.56384,,1,1,synthetic
+syn0629,Synthetic pharmacy 0629 (Whitefield),pharmacy,12.979185,77.761337,4.4,1,0,synthetic
+syn0630,Synthetic pharmacy 0630 (MG Road),pharmacy,12.99279,77.612835,3.2,0,0,synthetic
+syn0631,Synthetic emergency 0631 (Hebbal),emergency,13.03791,77.596288,,1,1,synthetic
+syn0632,Synthetic petrol 0632 (Majestic),petrol,12.994907,77.561606,,1,0,synthetic
+syn0633,Synthetic hospital 0633 (Koramangala),hospital,12.935231,77.625183,4.4,1,1,synthetic
+syn0634,Synthetic pharmacy 0634 (Mysore Road),pharmacy,12.923414,77.496794,3.3,1,0,synthetic
+syn0635,Synthetic restaurant 0635 (Majestic),restaurant,12.955985,77.587571,4.4,1,0,synthetic
+syn0636,Synthetic restaurant 0636 (Jayanagar),restaurant,12.925003,77.602016,4.8,1,0,synthetic
+syn0637,Synthetic pharmacy 0637 (Koramangala),pharmacy,12.923098,77.619642,4.2,0,0,synthetic
+syn0638,Synthetic restaurant 0638 (Majestic),restaurant,12.975769,77.570098,4.0,1,0,synthetic
+syn0639,Synthetic education 0639 (Mysore Road),education,12.899931,77.516539,4.7,1,0,synthetic
+syn0640,Synthetic education 0640 (Banashankari),education,12.92316,77.578208,3.4,1,0,synthetic
+syn0641,Synthetic pharmacy 0641 (Malleshwaram),pharmacy,13.003641,77.564743,3.4,1,0,synthetic
+syn0642,Synthetic restaurant 0642 (Jayanagar),restaurant,12.892576,77.590596,4.8,0,0,synthetic
+syn0643,Synthetic atm 0643 (Majestic),atm,12.970381,77.558859,,1,0,synthetic
+syn0644,Synthetic restaurant 0644 (Banashankari),restaurant,12.936617,77.538012,4.1,0,0,synthetic
+syn0645,Synthetic petrol 0645 (Hebbal),petrol,13.018045,77.583532,,1,0,synthetic
+syn0646,Synthetic restaurant 0646 (MG Road),restaurant,12.990642,77.589923,3.6,1,0,synthetic
+syn0647,Synthetic restaurant 0647 (Koramangala),restaurant,12.926799,77.651888,3.7,0,0,synthetic
+syn0648,Synthetic atm 0648 (Electronic City),atm,12.822889,77.689857,,1,0,synthetic
+syn0649,Synthetic atm 0649 (Koramangala),atm,12.932081,77.617794,,1,0,synthetic
+syn0650,Synthetic education 0650 (Hebbal),education,13.03685,77.607844,2.6,0,0,synthetic
+syn0651,Synthetic atm 0651 (Electronic City),atm,12.838351,77.657261,,0,0,synthetic
+syn0652,Synthetic petrol 0652 (Mysore Road),petrol,12.929713,77.493404,,1,0,synthetic
+syn0653,Synthetic atm 0653 (Yelahanka),atm,13.11525,77.567567,,1,0,synthetic
+syn0654,Synthetic pharmacy 0654 (Hebbal),pharmacy,13.029022,77.604686,2.7,1,0,synthetic
+syn0655,Synthetic restaurant 0655 (Malleshwaram),restaurant,13.009292,77.559011,4.0,1,0,synthetic
+syn0656,Synthetic atm 0656 (Whitefield),atm,12.96607,77.748818,,1,0,synthetic
+syn0657,Synthetic atm 0657 (Majestic),atm,12.980233,77.596266,,1,0,synthetic
+syn0658,Synthetic restaurant 0658 (Banashankari),restaurant,12.903224,77.556677,3.3,1,0,synthetic
+syn0659,Synthetic education 0659 (Mysore Road),education,12.900061,77.480002,3.8,0,0,synthetic
+syn0660,Synthetic restaurant 0660 (Majestic),restaurant,12.978496,77.579979,3.5,1,0,synthetic
+syn0661,Synthetic restaurant 0661 (MG Road),restaurant,12.993525,77.607544,4.1,1,0,synthetic
+syn0662,Synthetic education 0662 (MG Road),education,12.982924,77.609496,4.4,1,0,synthetic
+syn0663,Synthetic education 0663 (Indiranagar),education,12.975769,77.63938,4.7,0,0,synthetic
+syn0664,Synthetic restaurant 0664 (Majestic),restaurant,12.972458,77.577629,3.6,1,0,synthetic
+syn0665,Synthetic education 0665 (Electronic City),education,12.844175,77.655079,4.2,1,0,synthetic
+syn0666,Synthetic restaurant 0666 (Banashankari),restaurant,12.924376,77.548671,4.8,1,0,synthetic
+syn0667,Synthetic emergency 0667 (Koramangala),emergency,12.939903,77.631823,,0,1,synthetic
+syn0668,Synthetic restaurant 0668 (Indiranagar),restaurant,12.994897,77.650786,4.6,0,0,synthetic
+syn0669,Synthetic emergency 0669 (MG Road),emergency,12.974239,77.610442,,1,1,synthetic
+syn0670,Synthetic atm 0670 (Jayanagar),atm,12.916195,77.60069,,1,0,synthetic
+syn0671,Synthetic atm 0671 (Yelahanka),atm,13.099041,77.572142,,1,0,synthetic
+syn0672,Synthetic restaurant 0672 (Koramangala),restaurant,12.920998,77.613511,2.6,1,0,synthetic
+syn0673,Synthetic restaurant 0673 (Whitefield),restaurant,12.962405,77.748893,3.6,0,0,synthetic
+syn0674,Synthetic pharmacy 0674 (Hebbal),pharmacy,13.038279,77.595216,3.4,1,0,synthetic
+syn0675,Synthetic pharmacy 0675 (Malleshwaram),pharmacy,13.012384,77.586091,3.6,0,0,synthetic
+syn0676,Synthetic petrol 0676 (Malleshwaram),petrol,13.003063,77.564372,,0,0,synthetic
+syn0677,Synthetic pharmacy 0677 (Electronic City),pharmacy,12.837937,77.656186,3.1,1,0,synthetic
+syn0678,Synthetic pharmacy 0678 (Yelahanka),pharmacy,13.08839,77.5976,3.3,1,0,synthetic
+syn0679,Synthetic restaurant 0679 (Indiranagar),restaurant,12.957001,77.650997,4.9,1,0,synthetic
+syn0680,Synthetic pharmacy 0680 (Banashankari),pharmacy,12.939804,77.52448,4.2,0,0,synthetic
+syn0681,Synthetic emergency 0681 (Malleshwaram),emergency,12.999729,77.564654,,1,1,synthetic
+syn0682,Synthetic emergency 0682 (Yelahanka),emergency,13.093163,77.590422,,1,1,synthetic
+syn0683,Synthetic education 0683 (Mysore Road),education,12.914156,77.500815,4.4,1,0,synthetic
+syn0684,Synthetic hospital 0684 (Yelahanka),hospital,13.113362,77.61503,3.6,1,1,synthetic
+syn0685,Synthetic pharmacy 0685 (Hebbal),pharmacy,13.025482,77.597046,4.5,1,0,synthetic
+syn0686,Synthetic restaurant 0686 (Malleshwaram),restaurant,13.01973,77.565815,2.9,1,0,synthetic
+syn0687,Synthetic emergency 0687 (Malleshwaram),emergency,12.986078,77.56567,,1,1,synthetic
+syn0688,Synthetic atm 0688 (Majestic),atm,12.965703,77.519009,,0,0,synthetic
+syn0689,Synthetic petrol 0689 (Banashankari),petrol,12.931064,77.541412,,1,0,synthetic
+syn0690,Synthetic education 0690 (Malleshwaram),education,12.984232,77.573156,4.9,1,0,synthetic
+syn0691,Synthetic pharmacy 0691 (Mysore Road),pharmacy,12.918171,77.500474,2.8,1,0,synthetic
+syn0692,Synthetic pharmacy 0692 (Jayanagar),pharmacy,12.931638,77.614205,4.1,1,0,synthetic
+syn0693,Synthetic restaurant 0693 (Jayanagar),restaurant,12.923749,77.593,2.8,1,0,synthetic
+syn0694,Synthetic restaurant 0694 (Yelahanka),restaurant,13.111809,77.617381,3.7,1,0,synthetic
+syn0695,Synthetic atm 0695 (Koramangala),atm,12.935614,77.624687,,1,0,synthetic
+syn0696,Synthetic restaurant 0696 (Electronic City),restaurant,12.868965,77.654974,4.8,0,0,synthetic
+syn0697,Synthetic restaurant 0697 (Whitefield),restaurant,12.983506,77.752374,3.4,0,0,synthetic
+syn0698,Synthetic petrol 0698 (Hebbal),petrol,13.057814,77.585359,,1,0,synthetic
+syn0699,Synthetic education 0699 (Koramangala),education,12.943607,77.607076,4.3,0,0,synthetic
+syn0700,Synthetic restaurant 0700 (Yelahanka),restaurant,13.101235,77.596886,4.9,0,0,synthetic
+syn0701,Synthetic emergency 0701 (Yelahanka),emergency,13.095708,77.594187,,1,1,synthetic
+syn0702,Synthetic hospital 0702 (Jayanagar),hospital,12.934127,77.593683,4.1,1,1,synthetic
+syn0703,Synthetic pharmacy 0703 (Hebbal),pharmacy,13.037267,77.585767,3.0,1,0,synthetic
+syn0704,Synthetic education 0704 (Majestic),education,12.980493,77.569804,3.0,1,0,synthetic
+syn0705,Synthetic emergency 0705 (Indiranagar),emergency,12.962151,77.643693,,1,1,synthetic
+syn0706,Synthetic restaurant 0706 (Mysore Road),restaurant,12.92562,77.481856,3.8,1,0,synthetic
+syn0707,Synthetic emergency 0707 (Jayanagar),emergency,12.957321,77.601665,,0,1,synthetic
+syn0708,Synthetic atm 0708 (MG Road),atm,12.962206,77.595131,,1,0,synthetic
+syn0709,Synthetic emergency 0709 (Yelahanka),emergency,13.110071,77.602407,,0,1,synthetic
+syn0710,Synthetic education 0710 (Koramangala),education,12.923753,77.632103,3.1,0,0,synthetic
+syn0711,Synthetic restaurant 0711 (MG Road),restaurant,12.979304,77.608022,3.0,1,0,synthetic
+syn0712,Synthetic pharmacy 0712 (Banashankari),pharmacy,12.925609,77.547024,3.2,1,0,synthetic
+syn0713,Synthetic petrol 0713 (Hebbal),petrol,13.040609,77.614382,,0,0,synthetic
+syn0714,Synthetic restaurant 0714 (Banashankari),restaurant,12.931959,77.54918,3.4,1,0,synthetic
+syn0715,Synthetic restaurant 0715 (Yelahanka),restaurant,13.098759,77.601,3.5,1,0,synthetic
+syn0716,Synthetic pharmacy 0716 (MG Road),pharmacy,12.976657,77.598553,5.0,1,0,synthetic
+syn0717,Synthetic atm 0717 (Whitefield),atm,12.975622,77.765401,,0,0,synthetic
+syn0718,Synthetic petrol 0718 (Electronic City),petrol,12.823668,77.656086,,1,0,synthetic
+syn0719,Synthetic restaurant 0719 (Malleshwaram),restaurant,13.001599,77.55672,4.3,1,0,synthetic
+syn0720,Synthetic emergency 0720 (Banashankari),emergency,12.929413,77.548448,,1,1,synthetic
+syn0721,Synthetic atm 0721 (Hebbal),atm,13.03615,77.597548,,1,0,synthetic
+syn0722,Synthetic petrol 0722 (Banashankari),petrol,12.924808,77.532448,,0,0,synthetic
+syn0723,Synthetic restaurant 0723 (Electronic City),restaurant,12.843929,77.660279,2.8,1,0,synthetic
+syn0724,Synthetic education 0724 (Banashankari),education,12.930323,77.550886,4.9,1,0,synthetic
+syn0725,Synthetic restaurant 0725 (MG Road),restaurant,12.972805,77.603872,4.3,1,0,synthetic
+syn0726,Synthetic restaurant 0726 (Mysore Road),restaurant,12.921679,77.491239,3.7,1,0,synthetic
+syn0727,Synthetic atm 0727 (MG Road),atm,12.968405,77.605193,,1,0,synthetic
+syn0728,Synthetic hospital 0728 (Indiranagar),hospital,12.975294,77.6501,2.7,1,1,synthetic
+syn0729,Synthetic education 0729 (Banashankari),education,12.938791,77.507069,4.6,1,0,synthetic
+syn0730,Synthetic education 0730 (MG Road),education,12.969163,77.642723,4.2,0,0,synthetic
+syn0731,Synthetic restaurant 0731 (Mysore Road),restaurant,12.916537,77.502749,3.9,1,0,synthetic
+syn0732,Synthetic hospital 0732 (Yelahanka),hospital,13.094931,77.580508,3.0,0,1,synthetic
+syn0733,Synthetic education 0733 (Electronic City),education,12.841991,77.651128,3.5,0,0,synthetic
+syn0734,Synthetic restaurant 0734 (Hebbal),restaurant,13.038329,77.569755,4.6,1,0,synthetic
+syn0735,Synthetic restaurant 0735 (Malleshwaram),restaurant,13.012092,77.555315,4.1,0,0,synthetic
+syn0736,Synthetic education 0736 (Hebbal),education,13.036983,77.599544,3.9,1,0,synthetic
+syn0737,Synthetic restaurant 0737 (Mysore Road),restaurant,12.914122,77.528192,3.7,0,0,synthetic
+syn0738,Synthetic atm 0738 (Jayanagar),atm,12.898112,77.597379,,1,0,synthetic
+syn0739,Synthetic restaurant 0739 (MG Road),restaurant,13.010481,77.61057,3.6,1,0,synthetic
+syn0740,Synthetic pharmacy 0740 (Banashankari),pharmacy,12.929103,77.555097,4.3,1,0,synthetic
+syn0741,Synthetic atm 0741 (Jayanagar),atm,12.914133,77.598614,,1,0,synthetic
+syn0742,Synthetic pharmacy 0742 (Koramangala),pharmacy,12.922133,77.627734,3.9,1,0,synthetic
+syn0743,Synthetic education 0743 (Jayanagar),education,12.931264,77.594461,3.4,0,0,synthetic
+syn0744,Synthetic restaurant 0744 (Banashankari),restaurant,12.922514,77.555978,2.8,1,0,synthetic
+syn0745,Synthetic restaurant 0745 (Malleshwaram),restaurant,13.008003,77.56467,3.6,0,0,synthetic
+syn0746,Synthetic hospital 0746 (Jayanagar),hospital,12.917807,77.590496,3.9,0,0,synthetic
+syn0747,Synthetic restaurant 0747 (Yelahanka),restaurant,13.086254,77.590613,3.2,0,0,synthetic
+syn0748,Synthetic education 0748 (Mysore Road),education,12.924417,77.48705,2.8,0,0,synthetic
+syn0749,Synthetic emergency 0749 (Yelahanka),emergency,13.118654,77.600532,,1,1,synthetic
+syn0750,Synthetic atm 0750 (Mysore Road),atm,12.924657,77.510998,,0,0,synthetic
+syn0751,Synthetic restaurant 0751 (Indiranagar),restaurant,12.973901,77.640051,4.9,1,0,synthetic
+syn0752,Synthetic atm 0752 (Jayanagar),atm,12.924639,77.569824,,1,0,synthetic
+syn0753,Synthetic restaurant 0753 (Whitefield),restaurant,12.968027,77.752819,3.5,1,0,synthetic
+syn0754,Synthetic restaurant 0754 (Whitefield),restaurant,12.985861,77.765715,4.2,0,0,synthetic
+syn0755,Synthetic hospital 0755 (Indiranagar),hospital,12.985022,77.635316,4.2,0,0,synthetic
+syn0756,Synthetic restaurant 0756 (Jayanagar),restaurant,12.913122,77.596717,4.3,1,0,synthetic
+syn0757,Synthetic restaurant 0757 (Banashankari),restaurant,12.919434,77.547377,4.5,0,0,synthetic
+syn0758,Synthetic atm 0758 (Banashankari),atm,12.925688,77.521648,,1,0,synthetic
+syn0759,Synthetic atm 0759 (Malleshwaram),atm,13.043686,77.553601,,1,0,synthetic
+syn0760,Synthetic restaurant 0760 (Mysore Road),restaurant,12.918457,77.498217,3.1,1,0,synthetic
+syn0761,Synthetic atm 0761 (Yelahanka),atm,13.102999,77.6072,,1,0,synthetic
+syn0762,Synthetic atm 0762 (Electronic City),atm,12.871916,77.644412,,1,0,synthetic
+syn0763,Synthetic education 0763 (Electronic City),education,12.84349,77.633945,4.1,0,0,synthetic
+syn0764,Synthetic atm 0764 (Jayanagar),atm,12.912795,77.603038,,1,0,synthetic
+syn0765,Synthetic restaurant 0765 (Jayanagar),restaurant,12.918583,77.582705,3.4,0,0,synthetic
+syn0766,Synthetic hospital 0766 (Majestic),hospital,12.976618,77.573286,3.1,1,0,synthetic
+syn0767,Synthetic restaurant 0767 (Mysore Road),restaurant,12.915669,77.496572,3.5,1,0,synthetic
+syn0768,Synthetic restaurant 0768 (Koramangala),restaurant,12.931171,77.626101,4.6,1,0,synthetic
+syn0769,Synthetic emergency 0769 (Malleshwaram),emergency,13.003365,77.55972,,1,1,synthetic
+syn0770,Synthetic education 0770 (Malleshwaram),education,12.995052,77.548128,3.5,1,0,synthetic
+syn0771,Synthetic restaurant 0771 (MG Road),restaurant,12.974234,77.581571,2.7,1,0,synthetic
+syn0772,Synthetic restaurant 0772 (Electronic City),restaurant,12.844308,77.663417,4.7,1,0,synthetic
+syn0773,Synthetic restaurant 0773 (Yelahanka),restaurant,13.07351,77.586494,3.7,1,0,synthetic
+syn0774,Synthetic restaurant 0774 (Banashankari),restaurant,12.918722,77.527731,4.8,0,0,synthetic
+syn0775,Synthetic education 0775 (MG Road),education,12.97769,77.602784,4.3,0,0,synthetic
+syn0776,Synthetic hospital 0776 (Koramangala),hospital,12.942766,77.632612,3.5,1,0,synthetic
+syn0777,Synthetic emergency 0777 (Malleshwaram),emergency,13.001115,77.565223,,1,1,synthetic
+syn0778,Synthetic education 0778 (Hebbal),education,13.042714,77.617708,4.3,0,0,synthetic
+syn0779,Synthetic hospital 0779 (Hebbal),hospital,13.060081,77.573788,4.3,1,1,synthetic
+syn0780,Synthetic hospital 0780 (Banashankari),hospital,12.928846,77.555013,3.8,1,1,synthetic
+syn0781,Synthetic restaurant 0781 (Yelahanka),restaurant,13.116837,77.607178,2.7,1,0,synthetic
+syn0782,Synthetic atm 0782 (Electronic City),atm,12.815488,77.677571,,1,0,synthetic
+syn0783,Synthetic petrol 0783 (Jayanagar),petrol,12.955998,77.593662,,1,0,synthetic
+syn0784,Synthetic restaurant 0784 (Jayanagar),restaurant,12.952573,77.574048,3.3,1,0,synthetic
+syn0785,Synthetic restaurant 0785 (Malleshwaram),restaurant,12.998991,77.541958,4.2,1,0,synthetic
+syn0786,Synthetic restaurant 0786 (Whitefield),restaurant,12.99719,77.758276,4.6,1,0,synthetic
+syn0787,Synthetic emergency 0787 (Mysore Road),emergency,12.92968,77.507699,,1,1,synthetic
+syn0788,Synthetic restaurant 0788 (MG Road),restaurant,12.974894,77.606663,4.6,0,0,synthetic
+syn0789,Synthetic restaurant 0789 (Yelahanka),restaurant,13.103143,77.585119,4.1,1,0,synthetic
+syn0790,Synthetic pharmacy 0790 (Indiranagar),pharmacy,12.993651,77.667582,3.5,1,0,synthetic
+syn0791,Synthetic education 0791 (Yelahanka),education,13.095008,77.605662,3.5,1,0,synthetic
+syn0792,Synthetic atm 0792 (Banashankari),atm,12.924392,77.548368,,1,0,synthetic
+syn0793,Synthetic atm 0793 (Banashankari),atm,12.924787,77.545579,,0,0,synthetic
+syn0794,Synthetic atm 0794 (Koramangala),atm,12.935325,77.627752,,1,0,synthetic
+syn0795,Synthetic restaurant 0795 (Electronic City),restaurant,12.84109,77.659543,2.7,1,0,synthetic
+syn0796,Synthetic education 0796 (Mysore Road),education,12.917919,77.490976,4.5,1,0,synthetic
+syn0797,Synthetic education 0797 (Electronic City),education,12.823192,77.65915,4.6,1,0,synthetic
+syn0798,Synthetic petrol 0798 (Majestic),petrol,12.980886,77.57586,,1,0,synthetic
+syn0799,Synthetic restaurant 0799 (Jayanagar),restaurant,12.90648,77.595368,3.1,1,0,synthetic
+syn0800,Synthetic petrol 0800 (Indiranagar),petrol,12.987082,77.647082,,1,0,synthetic
+syn0801,Synthetic restaurant 0801 (Malleshwaram),restaurant,13.004977,77.558053,4.1,1,0,synthetic
+syn0802,Synthetic restaurant 0802 (MG Road),restaurant,12.959122,77.632945,2.7,1,0,synthetic
+syn0803,Synthetic petrol 0803 (MG Road),petrol,12.975569,77.60715,,0,0,synthetic
+syn0804,Synthetic restaurant 0804 (Hebbal),restaurant,13.03284,77.607076,2.9,1,0,synthetic
+syn0805,Synthetic pharmacy 0805 (Whitefield),pharmacy,12.972368,77.746328,3.7,1,0,synthetic
+syn0806,Synthetic atm 0806 (Malleshwaram),atm,13.002388,77.564767,,0,0,synthetic
+syn0807,Synthetic emergency 0807 (Banashankari),emergency,12.927242,77.536229,,1,1,synthetic
+syn0808,Synthetic restaurant 0808 (Electronic City),restaurant,12.843019,77.656725,4.3,0,0,synthetic
+syn0809,Synthetic restaurant 0809 (Majestic),restaurant,12.970621,77.574552,4.3,0,0,synthetic
+syn0810,Synthetic education 0810 (Electronic City),education,12.841264,77.661562,4.5,1,0,synthetic
+syn0811,Synthetic pharmacy 0811 (MG Road),pharmacy,12.950274,77.606969,3.5,1,0,synthetic
+syn0812,Synthetic pharmacy 0812 (Yelahanka),pharmacy,13.117893,77.607415,3.7,1,0,synthetic
+syn0813,Synthetic petrol 0813 (Mysore Road),petrol,12.921197,77.471743,,1,0,synthetic
+syn0814,Synthetic restaurant 0814 (Jayanagar),restaurant,12.914088,77.602735,4.8,1,0,synthetic
+syn0815,Synthetic atm 0815 (MG Road),atm,12.985739,77.61508,,1,0,synthetic
+syn0816,Synthetic pharmacy 0816 (Banashankari),pharmacy,12.916687,77.565003,3.8,0,0,synthetic
+syn0817,Synthetic emergency 0817 (Hebbal),emergency,13.021552,77.578611,,0,1,synthetic
+syn0818,Synthetic education 0818 (Electronic City),education,12.825097,77.659203,3.0,1,0,synthetic
+syn0819,Synthetic restaurant 0819 (Banashankari),restaurant,12.925623,77.546259,3.3,1,0,synthetic
+syn0820,Synthetic atm 0820 (Jayanagar),atm,12.919984,77.605352,,1,0,synthetic
+syn0821,Synthetic restaurant 0821 (MG Road),restaurant,12.98693,77.598496,4.7,1,0,synthetic
+syn0822,Synthetic emergency 0822 (Whitefield),emergency,12.980814,77.746359,,1,1,synthetic
+syn0823,Synthetic hospital 0823 (Majestic),hospital,12.973984,77.568294,2.8,1,1,synthetic
+syn0824,Synthetic atm 0824 (Banashankari),atm,12.911737,77.570512,,1,0,synthetic
+syn0825,Synthetic restaurant 0825 (Koramangala),restaurant,12.934003,77.617182,3.1,1,0,synthetic
+syn0826,Synthetic restaurant 0826 (MG Road),restaurant,12.974251,77.606766,3.8,1,0,synthetic
+syn0827,Synthetic restaurant 0827 (MG Road),restaurant,12.983805,77.590394,4.9,0,0,synthetic
+syn0828,Synthetic restaurant 0828 (Koramangala),restaurant,12.940763,77.617375,3.8,1,0,synthetic
+syn0829,Synthetic pharmacy 0829 (Indiranagar),pharmacy,12.974023,77.64005,4.6,1,0,synthetic
+syn0830,Synthetic hospital 0830 (Whitefield),hospital,12.971682,77.771769,4.2,1,0,synthetic
+syn0831,Synthetic atm 0831 (Mysore Road),atm,12.926134,77.492868,,1,0,synthetic
+syn0832,Synthetic pharmacy 0832 (Hebbal),pharmacy,13.024278,77.596718,3.8,1,0,synthetic
+syn0833,Synthetic hospital 0833 (Whitefield),hospital,12.964772,77.75597,4.7,1,1,synthetic
+syn0834,Synthetic education 0834 (MG Road),education,12.975052,77.606397,2.5,1,0,synthetic
+syn0835,Synthetic restaurant 0835 (Yelahanka),restaurant,13.089785,77.596165,2.9,1,0,synthetic
+syn0836,Synthetic atm 0836 (Mysore Road),atm,12.912437,77.497714,,1,0,synthetic
+syn0837,Synthetic education 0837 (MG Road),education,12.978887,77.577787,3.9,0,0,synthetic
+syn0838,Synthetic restaurant 0838 (Malleshwaram),restaurant,13.012562,77.574032,3.1,1,0,synthetic
+syn0839,Synthetic education 0839 (Mysore Road),education,12.930085,77.510368,3.0,1,0,synthetic
+syn0840,Synthetic pharmacy 0840 (Whitefield),pharmacy,12.972238,77.747128,3.0,1,0,synthetic
+syn0841,Synthetic restaurant 0841 (Malleshwaram),restaurant,13.012257,77.567015,3.3,1,0,synthetic
+syn0842,Synthetic hospital 0842 (Koramangala),hospital,12.937982,77.645126,4.0,1,1,synthetic
+syn0843,Synthetic education 0843 (Yelahanka),education,13.096801,77.591595,4.0,0,0,synthetic
+syn0844,Synthetic emergency 0844 (Jayanagar),emergency,12.926009,77.596008,,1,1,synthetic
+syn0845,Synthetic education 0845 (Banashankari),education,12.947524,77.540912,3.4,0,0,synthetic
+syn0846,Synthetic restaurant 0846 (Whitefield),restaurant,12.957923,77.7569,3.5,0,0,synthetic
+syn0847,Synthetic pharmacy 0847 (Mysore Road),pharmacy,12.935437,77.494835,4.3,1,0,synthetic
+syn0848,Synthetic restaurant 0848 (Mysore Road),restaurant,12.925356,77.496654,3.6,1,0,synthetic
+syn0849,Synthetic restaurant 0849 (Malleshwaram),restaurant,13.006181,77.554521,2.6,1,0,synthetic
+syn0850,Synthetic restaurant 0850 (Malleshwaram),restaurant,13.023883,77.552864,3.2,1,0,synthetic
+syn0851,Synthetic atm 0851 (Hebbal),atm,13.026702,77.590498,,1,0,synthetic
+syn0852,Synthetic pharmacy 0852 (Koramangala),pharmacy,12.939824,77.629644,3.4,1,0,synthetic
+syn0853,Synthetic atm 0853 (Jayanagar),atm,12.922389,77.591144,,0,0,synthetic
+syn0854,Synthetic education 0854 (Hebbal),education,13.024862,77.562868,2.9,1,0,synthetic
+syn0855,Synthetic atm 0855 (Electronic City),atm,12.848292,77.648756,,1,0,synthetic
+syn0856,Synthetic atm 0856 (Banashankari),atm,12.926219,77.546661,,1,0,synthetic
+syn0857,Synthetic restaurant 0857 (Banashankari),restaurant,12.950932,77.529207,2.5,0,0,synthetic
+syn0858,Synthetic restaurant 0858 (Mysore Road),restaurant,12.915484,77.492514,4.8,1,0,synthetic
+syn0859,Synthetic atm 0859 (Hebbal),atm,13.0201,77.592795,,1,0,synthetic
+syn0860,Synthetic emergency 0860 (Koramangala),emergency,12.915564,77.643834,,0,1,synthetic
+syn0861,Synthetic restaurant 0861 (Jayanagar),restaurant,12.918005,77.584196,3.2,0,0,synthetic
+syn0862,Synthetic emergency 0862 (Koramangala),emergency,12.931104,77.641106,,1,1,synthetic
+syn0863,Synthetic emergency 0863 (Hebbal),emergency,13.062334,77.579369,,1,1,synthetic
+syn0864,Synthetic education 0864 (Koramangala),education,12.916336,77.599323,4.9,1,0,synthetic
+syn0865,Synthetic restaurant 0865 (Jayanagar),restaurant,12.943554,77.579218,2.8,1,0,synthetic
+syn0866,Synthetic atm 0866 (Malleshwaram),atm,12.983973,77.561706,,1,0,synthetic
+syn0867,Synthetic pharmacy 0867 (Malleshwaram),pharmacy,13.005848,77.565581,4.4,1,0,synthetic
+syn0868,Synthetic atm 0868 (Whitefield),atm,12.948233,77.75607,,1,0,synthetic
+syn0869,Synthetic restaurant 0869 (Hebbal),restaurant,13.028737,77.60301,4.0,1,0,synthetic
+syn0870,Synthetic education 0870 (Jayanagar),education,12.882768,77.596248,2.8,0,0,synthetic
+syn0871,Synthetic atm 0871 (Banashankari),atm,12.925416,77.53744,,1,0,synthetic
+syn0872,Synthetic education 0872 (Majestic),education,12.990271,77.587035,4.6,1,0,synthetic
+syn0873,Synthetic atm 0873 (Malleshwaram),atm,13.005018,77.563481,,1,0,synthetic
+syn0874,Synthetic restaurant 0874 (Yelahanka),restaurant,13.099709,77.592705,3.2,0,0,synthetic
+syn0875,Synthetic education 0875 (Mysore Road),education,12.929068,77.503808,3.7,1,0,synthetic
+syn0876,Synthetic restaurant 0876 (Majestic),restaurant,12.984266,77.606574,3.8,1,0,synthetic
+syn0877,Synthetic emergency 0877 (Yelahanka),emergency,13.084706,77.596744,,1,1,synthetic
+syn0878,Synthetic atm 0878 (Indiranagar),atm,13.003636,77.656592,,0,0,synthetic
+syn0879,Synthetic atm 0879 (MG Road),atm,12.975032,77.587494,,1,0,synthetic
+syn0880,Synthetic restaurant 0880 (Malleshwaram),restaurant,12.987176,77.590442,4.8,1,0,synthetic
+syn0881,Synthetic restaurant 0881 (Indiranagar),restaurant,12.986991,77.644399,3.3,1,0,synthetic
+syn0882,Synthetic restaurant 0882 (Malleshwaram),restaurant,13.006183,77.526954,3.2,0,0,synthetic
+syn0883,Synthetic emergency 0883 (Hebbal),emergency,13.015467,77.598072,,1,1,synthetic
+syn0884,Synthetic restaurant 0884 (Majestic),restaurant,12.979034,77.546,3.2,1,0,synthetic
+syn0885,Synthetic emergency 0885 (Banashankari),emergency,12.955081,77.559247,,1,1,synthetic
+syn0886,Synthetic restaurant 0886 (Electronic City),restaurant,12.847508,77.659314,4.1,1,0,synthetic
+syn0887,Synthetic emergency 0887 (MG Road),emergency,12.966192,77.61404,,1,1,synthetic
+syn0888,Synthetic petrol 0888 (Majestic),petrol,12.974199,77.572622,,1,0,synthetic
+syn0889,Synthetic restaurant 0889 (Indiranagar),restaurant,12.99329,77.682441,4.8,1,0,synthetic
+syn0890,Synthetic pharmacy 0890 (Banashankari),pharmacy,12.924406,77.54746,4.0,1,0,synthetic
+syn0891,Synthetic atm 0891 (Koramangala),atm,12.919608,77.631564,,1,0,synthetic
+syn0892,Synthetic restaurant 0892 (Electronic City),restaurant,12.830825,77.637173,4.3,1,0,synthetic
+syn0893,Synthetic pharmacy 0893 (Majestic),pharmacy,12.996187,77.588781,3.7,1,0,synthetic
+syn0894,Synthetic restaurant 0894 (Majestic),restaurant,12.972768,77.581129,3.4,1,0,synthetic
+syn0895,Synthetic restaurant 0895 (Koramangala),restaurant,12.934831,77.622632,2.7,0,0,synthetic
+syn0896,Synthetic atm 0896 (Majestic),atm,12.961961,77.572361,,1,0,synthetic
+syn0897,Synthetic pharmacy 0897 (Majestic),pharmacy,12.978636,77.578598,4.8,0,0,synthetic
+syn0898,Synthetic pharmacy 0898 (Electronic City),pharmacy,12.855496,77.657153,2.9,1,0,synthetic
+syn0899,Synthetic atm 0899 (Majestic),atm,12.983465,77.576256,,1,0,synthetic
+syn0900,Synthetic hospital 0900 (Malleshwaram),hospital,12.995332,77.559723,3.8,1,0,synthetic
+syn0901,Synthetic education 0901 (Electronic City),education,12.847773,77.662181,4.8,1,0,synthetic
+syn0902,Synthetic education 0902 (Indiranagar),education,12.987754,77.655693,3.9,1,0,synthetic
+syn0903,Synthetic petrol 0903 (Electronic City),petrol,12.862689,77.690184,,0,0,synthetic
+syn0904,Synthetic atm 0904 (Majestic),atm,12.973372,77.574718,,1,0,synthetic
+syn0905,Synthetic emergency 0905 (Hebbal),emergency,13.054464,77.573309,,1,1,synthetic
+syn0906,Synthetic restaurant 0906 (Yelahanka),restaurant,13.099772,77.59643,3.6,0,0,synthetic
+syn0907,Synthetic education 0907 (Koramangala),education,12.94218,77.624176,3.4,0,0,synthetic
+syn0908,Synthetic atm 0908 (MG Road),atm,12.977452,77.614923,,1,0,synthetic
+syn0909,Synthetic education 0909 (MG Road),education,12.957167,77.605203,4.8,1,0,synthetic
+syn0910,Synthetic education 0910 (Mysore Road),education,12.895644,77.488023,3.9,1,0,synthetic
+syn0911,Synthetic restaurant 0911 (Electronic City),restaurant,12.835399,77.661445,3.0,1,0,synthetic
+syn0912,Synthetic education 0912 (Mysore Road),education,12.928387,77.501036,3.7,1,0,synthetic
+syn0913,Synthetic restaurant 0913 (Indiranagar),restaurant,12.976859,77.638633,2.9,1,0,synthetic
+syn0914,Synthetic restaurant 0914 (Mysore Road),restaurant,12.935768,77.495524,3.4,1,0,synthetic
+syn0915,Synthetic restaurant 0915 (Majestic),restaurant,12.978086,77.564451,4.5,0,0,synthetic
+syn0916,Synthetic atm 0916 (Indiranagar),atm,13.035487,77.638654,,1,0,synthetic
+syn0917,Synthetic restaurant 0917 (Malleshwaram),restaurant,13.036929,77.601748,3.9,1,0,synthetic
+syn0918,Synthetic atm 0918 (Malleshwaram),atm,12.994871,77.571582,,1,0,synthetic
+syn0919,Synthetic petrol 0919 (Jayanagar),petrol,12.920589,77.594692,,1,0,synthetic
+syn0920,Synthetic atm 0920 (Indiranagar),atm,12.978821,77.627182,,1,0,synthetic
+syn0921,Synthetic hospital 0921 (Mysore Road),hospital,12.928987,77.492336,2.9,0,1,synthetic
+syn0922,Synthetic restaurant 0922 (Yelahanka),restaurant,13.101765,77.599383,3.8,1,0,synthetic
+syn0923,Synthetic education 0923 (Koramangala),education,12.935183,77.624552,3.4,1,0,synthetic
+syn0924,Synthetic restaurant 0924 (Majestic),restaurant,12.978022,77.579358,3.8,1,0,synthetic
+syn0925,Synthetic petrol 0925 (MG Road),petrol,12.971568,77.605426,,1,0,synthetic
+syn0926,Synthetic pharmacy 0926 (Hebbal),pharmacy,13.043805,77.600725,3.3,1,0,synthetic
+syn0927,Synthetic education 0927 (Electronic City),education,12.843789,77.660039,3.3,1,0,synthetic
+syn0928,Synthetic restaurant 0928 (Indiranagar),restaurant,12.976884,77.639783,3.6,1,0,synthetic
+syn0929,Synthetic restaurant 0929 (Indiranagar),restaurant,12.98187,77.639304,3.9,1,0,synthetic
+syn0930,Synthetic atm 0930 (Banashankari),atm,12.906111,77.560276,,1,0,synthetic
+syn0931,Synthetic education 0931 (Yelahanka),education,13.108651,77.602728,2.6,1,0,synthetic
+syn0932,Synthetic restaurant 0932 (Majestic),restaurant,12.969491,77.566529,3.3,0,0,synthetic
+syn0933,Synthetic petrol 0933 (Majestic),petrol,12.949097,77.577053,,1,0,synthetic
+syn0934,Synthetic education 0934 (Hebbal),education,13.031125,77.598338,2.8,1,0,synthetic
+syn0935,Synthetic restaurant 0935 (Whitefield),restaurant,12.965505,77.770782,4.0,1,0,synthetic
+syn0936,Synthetic atm 0936 (Majestic),atm,12.968715,77.560465,,1,0,synthetic
+syn0937,Synthetic restaurant 0937 (Koramangala),restaurant,12.934797,77.622317,3.3,1,0,synthetic
+syn0938,Synthetic restaurant 0938 (Hebbal),restaurant,13.036675,77.602065,4.7,1,0,synthetic
+syn0939,Synthetic education 0939 (Mysore Road),education,12.943352,77.541675,2.6,1,0,synthetic
+syn0940,Synthetic atm 0940 (Koramangala),atm,12.934926,77.623125,,1,0,synthetic
+syn0941,Synthetic atm 0941 (Mysore Road),atm,12.924923,77.498574,,1,0,synthetic
+syn0942,Synthetic education 0942 (Koramangala),education,12.91104,77.618506,2.5,1,0,synthetic
+syn0943,Synthetic restaurant 0943 (Electronic City),restaurant,12.836892,77.678452,4.1,1,0,synthetic
+syn0944,Synthetic pharmacy 0944 (MG Road),pharmacy,12.9737,77.60686,3.4,1,0,synthetic
+syn0945,Synthetic restaurant 0945 (Malleshwaram),restaurant,12.975416,77.55802,2.9,1,0,synthetic
+syn0946,Synthetic education 0946 (Malleshwaram),education,13.005542,77.566609,4.1,0,0,synthetic
+syn0947,Synthetic atm 0947 (Jayanagar),atm,12.94614,77.598188,,1,0,synthetic
+syn0948,Synthetic petrol 0948 (Jayanagar),petrol,12.926268,77.598033,,1,0,synthetic
+syn0949,Synthetic petrol 0949 (Mysore Road),petrol,12.942748,77.525942,,1,0,synthetic
+syn0950,Synthetic atm 0950 (Electronic City),atm,12.854816,77.664184,,0,0,synthetic
+syn0951,Synthetic restaurant 0951 (Whitefield),restaurant,12.933785,77.72277,3.2,0,0,synthetic
+syn0952,Synthetic atm 0952 (Koramangala),atm,12.945331,77.629141,,1,0,synthetic
+syn0953,Synthetic atm 0953 (Banashankari),atm,12.943518,77.527358,,1,0,synthetic
+syn0954,Synthetic pharmacy 0954 (Koramangala),pharmacy,12.94537,77.63142,3.0,1,0,synthetic
+syn0955,Synthetic restaurant 0955 (Mysore Road),restaurant,12.91798,77.500601,4.0,1,0,synthetic
+syn0956,Synthetic pharmacy 0956 (Electronic City),pharmacy,12.871091,77.634901,2.7,1,0,synthetic
+syn0957,Synthetic education 0957 (Jayanagar),education,12.908894,77.566505,4.8,1,0,synthetic
+syn0958,Synthetic education 0958 (Indiranagar),education,12.995377,77.654752,3.5,1,0,synthetic
+syn0959,Synthetic atm 0959 (Banashankari),atm,12.930386,77.551403,,0,0,synthetic
+syn0960,Synthetic restaurant 0960 (Mysore Road),restaurant,12.912021,77.490949,4.3,1,0,synthetic
+syn0961,Synthetic restaurant 0961 (Banashankari),restaurant,12.948184,77.543659,3.6,1,0,synthetic
+syn0962,Synthetic pharmacy 0962 (Malleshwaram),pharmacy,12.983644,77.563881,3.4,1,0,synthetic
+syn0963,Synthetic pharmacy 0963 (Koramangala),pharmacy,12.952127,77.640637,2.8,1,0,synthetic
+syn0964,Synthetic emergency 0964 (Whitefield),emergency,12.982085,77.754949,,0,1,synthetic
+syn0965,Synthetic education 0965 (Majestic),education,12.96568,77.571442,2.5,1,0,synthetic
+syn0966,Synthetic pharmacy 0966 (Malleshwaram),pharmacy,13.001692,77.570646,3.5,1,0,synthetic
+syn0967,Synthetic emergency 0967 (Indiranagar),emergency,12.97711,77.63798,,1,1,synthetic
+syn0968,Synthetic education 0968 (Electronic City),education,12.841813,77.659106,4.4,1,0,synthetic
+syn0969,Synthetic education 0969 (Majestic),education,12.988739,77.563442,3.3,1,0,synthetic
+syn0970,Synthetic atm 0970 (Jayanagar),atm,12.935549,77.604837,,1,0,synthetic
+syn0971,Synthetic education 0971 (Jayanagar),education,12.92078,77.589658,2.9,1,0,synthetic
+syn0972,Synthetic education 0972 (Malleshwaram),education,13.005627,77.564542,4.1,0,0,synthetic
+syn0973,Synthetic atm 0973 (Hebbal),atm,13.033729,77.604512,,1,0,synthetic
+syn0974,Synthetic education 0974 (Malleshwaram),education,12.981626,77.557638,3.6,1,0,synthetic
+syn0975,Synthetic education 0975 (Majestic),education,12.977304,77.572282,3.7,1,0,synthetic
+syn0976,Synthetic restaurant 0976 (Yelahanka),restaurant,13.097627,77.600512,4.0,0,0,synthetic
+syn0977,Synthetic restaurant 0977 (Banashankari),restaurant,12.931305,77.522347,3.5,0,0,synthetic
+syn0978,Synthetic petrol 0978 (Electronic City),petrol,12.848789,77.659115,,0,0,synthetic
+syn0979,Synthetic atm 0979 (Electronic City),atm,12.842831,77.652446,,1,0,synthetic
+syn0980,Synthetic atm 0980 (Banashankari),atm,12.932503,77.517174,,1,0,synthetic
+syn0981,Synthetic emergency 0981 (Majestic),emergency,12.977174,77.575414,,1,1,synthetic
+syn0982,Synthetic education 0982 (Mysore Road),education,12.914701,77.503438,3.1,1,0,synthetic
+syn0983,Synthetic restaurant 0983 (Banashankari),restaurant,12.908367,77.538513,4.5,0,0,synthetic
+syn0984,Synthetic restaurant 0984 (Banashankari),restaurant,12.925395,77.549171,4.3,1,0,synthetic
+syn0985,Synthetic restaurant 0985 (Malleshwaram),restaurant,12.99888,77.564203,2.7,1,0,synthetic
+syn0986,Synthetic pharmacy 0986 (Majestic),pharmacy,12.97749,77.58548,4.5,1,0,synthetic
+syn0987,Synthetic restaurant 0987 (Yelahanka),restaurant,13.100084,77.605002,4.0,1,0,synthetic
+syn0988,Synthetic education 0988 (Malleshwaram),education,13.002183,77.535912,2.9,1,0,synthetic
+syn0989,Synthetic restaurant 0989 (Majestic),restaurant,12.962026,77.549629,4.5,1,0,synthetic
+syn0990,Synthetic hospital 0990 (Yelahanka),hospital,13.121238,77.627662,3.2,0,1,synthetic
+syn0991,Synthetic restaurant 0991 (Hebbal),restaurant,13.039267,77.604445,3.4,1,0,synthetic
+syn0992,Synthetic emergency 0992 (Mysore Road),emergency,12.928634,77.496486,,1,1,synthetic
+syn0993,Synthetic education 0993 (Koramangala),education,12.91661,77.616282,4.9,1,0,synthetic
+syn0994,Synthetic pharmacy 0994 (Hebbal),pharmacy,13.033906,77.597451,2.5,1,0,synthetic
+syn0995,Synthetic education 0995 (Hebbal),education,13.041745,77.590165,2.6,1,0,synthetic
+syn0996,Synthetic emergency 0996 (Majestic),emergency,12.974609,77.571447,,1,1,synthetic
+syn0997,Synthetic atm 0997 (Electronic City),atm,12.849094,77.665712,,1,0,synthetic
+syn0998,Synthetic restaurant 0998 (Malleshwaram),restaurant,12.994109,77.570208,4.9,1,0,synthetic
+syn0999,Synthetic restaurant 0999 (Electronic City),restaurant,12.862277,77.663598,5.0,1,0,synthetic
+syn1000,Synthetic hospital 1000 (Mysore Road),hospital,12.906708,77.494562,3.9,0,1,synthetic
+syn1001,Synthetic atm 1001 (Koramangala),atm,12.938149,77.623425,,1,0,synthetic
+syn1002,Synthetic atm 1002 (Malleshwaram),atm,13.005905,77.563143,,1,0,synthetic
+syn1003,Synthetic pharmacy 1003 (Whitefield),pharmacy,12.981183,77.733647,4.1,1,0,synthetic
+syn1004,Synthetic atm 1004 (Whitefield),atm,12.994986,77.721498,,0,0,synthetic
+syn1005,Synthetic atm 1005 (Whitefield),atm,12.980345,77.760092,,1,0,synthetic
+syn1006,Synthetic emergency 1006 (Yelahanka),emergency,13.106059,77.594819,,0,1,synthetic
+syn1007,Synthetic pharmacy 1007 (Electronic City),pharmacy,12.832396,77.661426,4.3,1,0,synthetic
+syn1008,Synthetic atm 1008 (MG Road),atm,12.996899,77.617729,,1,0,synthetic
+syn1009,Synthetic education 1009 (Jayanagar),education,12.924778,77.596056,4.1,1,0,synthetic
+syn1010,Synthetic pharmacy 1010 (Indiranagar),pharmacy,12.975027,77.612591,4.9,1,0,synthetic
+syn1011,Synthetic hospital 1011 (Hebbal),hospital,13.029979,77.595375,3.8,1,0,synthetic
+syn1012,Synthetic restaurant 1012 (Banashankari),restaurant,12.912312,77.552147,4.2,1,0,synthetic
+syn1013,Synthetic restaurant 1013 (Electronic City),restaurant,12.839626,77.654227,3.1,1,0,synthetic
+syn1014,Synthetic atm 1014 (Indiranagar),atm,12.944621,77.635661,,1,0,synthetic
+syn1015,Synthetic emergency 1015 (Majestic),emergency,12.994361,77.591128,,1,1,synthetic
+syn1016,Synthetic restaurant 1016 (MG Road),restaurant,12.976685,77.606959,4.9,1,0,synthetic
+syn1017,Synthetic emergency 1017 (Koramangala),emergency,12.93041,77.626868,,1,1,synthetic
+syn1018,Synthetic restaurant 1018 (Whitefield),restaurant,12.967638,77.754202,4.3,1,0,synthetic
+syn1019,Synthetic restaurant 1019 (Yelahanka),restaurant,13.107415,77.590448,4.6,1,0,synthetic
+syn1020,Synthetic pharmacy 1020 (Hebbal),pharmacy,13.047661,77.618332,3.8,1,0,synthetic
+syn1021,Synthetic atm 1021 (Malleshwaram),atm,12.985733,77.543252,,1,0,synthetic
+syn1022,Synthetic atm 1022 (Yelahanka),atm,13.129609,77.572216,,1,0,synthetic
+syn1023,Synthetic restaurant 1023 (Koramangala),restaurant,12.946348,77.627498,4.2,0,0,synthetic
+syn1024,Synthetic atm 1024 (MG Road),atm,13.000912,77.616968,,1,0,synthetic
+syn1025,Synthetic restaurant 1025 (Electronic City),restaurant,12.840608,77.663481,3.3,1,0,synthetic
+syn1026,Synthetic restaurant 1026 (Mysore Road),restaurant,12.921951,77.497937,3.4,1,0,synthetic
+syn1027,Synthetic hospital 1027 (Koramangala),hospital,12.932479,77.639096,2.8,1,1,synthetic
+syn1028,Synthetic emergency 1028 (Electronic City),emergency,12.825609,77.661156,,0,1,synthetic
+syn1029,Synthetic emergency 1029 (Banashankari),emergency,12.932424,77.555713,,0,1,synthetic
+syn1030,Synthetic pharmacy 1030 (Indiranagar),pharmacy,13.005939,77.635348,3.1,1,0,synthetic
+syn1031,Synthetic petrol 1031 (Mysore Road),petrol,12.923639,77.505435,,0,0,synthetic
+syn1032,Synthetic restaurant 1032 (Jayanagar),restaurant,12.920455,77.594413,3.1,1,0,synthetic
+syn1033,Synthetic restaurant 1033 (Mysore Road),restaurant,12.916764,77.512576,2.7,1,0,synthetic
+syn1034,Synthetic atm 1034 (Yelahanka),atm,13.093425,77.591914,,1,0,synthetic
+syn1035,Synthetic restaurant 1035 (Jayanagar),restaurant,12.926721,77.592543,4.5,1,0,synthetic
+syn1036,Synthetic atm 1036 (Indiranagar),atm,12.978223,77.641874,,1,0,synthetic
+syn1037,Synthetic pharmacy 1037 (Koramangala),pharmacy,12.966298,77.616115,4.7,1,0,synthetic
+syn1038,Synthetic hospital 1038 (Majestic),hospital,13.017754,77.556074,3.7,0,0,synthetic
+syn1039,Synthetic restaurant 1039 (Banashankari),restaurant,12.926451,77.566812,3.6,1,0,synthetic
+syn1040,Synthetic petrol 1040 (Hebbal),petrol,13.047134,77.589257,,1,0,synthetic
+syn1041,Synthetic restaurant 1041 (Majestic),restaurant,12.978011,77.568379,2.7,1,0,synthetic
+syn1042,Synthetic atm 1042 (Whitefield),atm,12.96182,77.750457,,1,0,synthetic
+syn1043,Synthetic hospital 1043 (Koramangala),hospital,12.93676,77.624114,3.1,1,0,synthetic
+syn1044,Synthetic restaurant 1044 (Malleshwaram),restaurant,13.005639,77.557071,3.9,1,0,synthetic
+syn1045,Synthetic pharmacy 1045 (Jayanagar),pharmacy,12.914915,77.586275,2.9,1,0,synthetic
+syn1046,Synthetic restaurant 1046 (Jayanagar),restaurant,12.922396,77.598866,4.1,1,0,synthetic
+syn1047,Synthetic emergency 1047 (Whitefield),emergency,12.975607,77.743791,,0,1,synthetic
+syn1048,Synthetic pharmacy 1048 (Yelahanka),pharmacy,13.072691,77.599996,3.3,1,0,synthetic
+syn1049,Synthetic education 1049 (Jayanagar),education,12.94163,77.594478,4.5,1,0,synthetic
+syn1050,Synthetic hospital 1050 (Malleshwaram),hospital,13.007874,77.579979,4.1,0,1,synthetic
+syn1051,Synthetic pharmacy 1051 (Majestic),pharmacy,12.979084,77.557805,4.9,1,0,synthetic
+syn1052,Synthetic atm 1052 (Indiranagar),atm,12.987861,77.623971,,1,0,synthetic
+syn1053,Synthetic restaurant 1053 (Whitefield),restaurant,12.964939,77.727697,2.8,0,0,synthetic
+syn1054,Synthetic restaurant 1054 (Koramangala),restaurant,12.96227,77.599226,4.2,1,0,synthetic
+syn1055,Synthetic pharmacy 1055 (Koramangala),pharmacy,12.932051,77.642383,2.8,1,0,synthetic
+syn1056,Synthetic emergency 1056 (Indiranagar),emergency,12.975492,77.631033,,0,1,synthetic
+syn1057,Synthetic restaurant 1057 (Koramangala),restaurant,12.91287,77.655942,2.9,1,0,synthetic
+syn1058,Synthetic petrol 1058 (MG Road),petrol,12.975291,77.600248,,1,0,synthetic
+syn1059,Synthetic atm 1059 (Mysore Road),atm,12.923456,77.498615,,1,0,synthetic
+syn1060,Synthetic restaurant 1060 (Whitefield),restaurant,12.976092,77.741336,4.3,0,0,synthetic
+syn1061,Synthetic education 1061 (Malleshwaram),education,12.998207,77.570799,5.0,1,0,synthetic
+syn1062,Synthetic education 1062 (MG Road),education,12.979889,77.606242,3.0,0,0,synthetic
+syn1063,Synthetic restaurant 1063 (Jayanagar),restaurant,12.919392,77.593441,3.1,1,0,synthetic
+syn1064,Synthetic education 1064 (Hebbal),education,13.028102,77.577095,3.9,1,0,synthetic
+syn1065,Synthetic restaurant 1065 (Majestic),restaurant,12.955997,77.559414,4.4,1,0,synthetic
+syn1066,Synthetic hospital 1066 (Whitefield),hospital,12.964197,77.759409,4.2,1,1,synthetic
+syn1067,Synthetic restaurant 1067 (Majestic),restaurant,12.995121,77.555453,4.1,1,0,synthetic
+syn1068,Synthetic emergency 1068 (Yelahanka),emergency,13.117377,77.601257,,1,1,synthetic
+syn1069,Synthetic pharmacy 1069 (Majestic),pharmacy,12.97062,77.575865,3.0,0,0,synthetic
+syn1070,Synthetic restaurant 1070 (Electronic City),restaurant,12.853136,77.664011,3.5,1,0,synthetic
+syn1071,Synthetic restaurant 1071 (Whitefield),restaurant,12.965264,77.745321,3.2,1,0,synthetic
+syn1072,Synthetic restaurant 1072 (Jayanagar),restaurant,12.927305,77.612925,4.6,1,0,synthetic
+syn1073,Synthetic atm 1073 (Whitefield),atm,12.952914,77.736863,,1,0,synthetic
+syn1074,Synthetic emergency 1074 (Yelahanka),emergency,13.072177,77.595582,,1,1,synthetic
+syn1075,Synthetic restaurant 1075 (Electronic City),restaurant,12.830688,77.673771,3.0,1,0,synthetic
+syn1076,Synthetic pharmacy 1076 (Yelahanka),pharmacy,13.105008,77.59268,3.7,1,0,synthetic
+syn1077,Synthetic pharmacy 1077 (Whitefield),pharmacy,12.963964,77.754723,4.5,1,0,synthetic
+syn1078,Synthetic education 1078 (Koramangala),education,12.929977,77.66003,4.6,1,0,synthetic
+syn1079,Synthetic pharmacy 1079 (Indiranagar),pharmacy,12.978271,77.640824,4.8,1,0,synthetic
+syn1080,Synthetic hospital 1080 (Yelahanka),hospital,13.107088,77.605201,4.5,1,0,synthetic
+syn1081,Synthetic pharmacy 1081 (MG Road),pharmacy,12.977887,77.600863,3.2,0,0,synthetic
+syn1082,Synthetic restaurant 1082 (Electronic City),restaurant,12.845884,77.655617,3.2,1,0,synthetic
+syn1083,Synthetic hospital 1083 (Jayanagar),hospital,12.927101,77.583935,3.9,1,0,synthetic
+syn1084,Synthetic education 1084 (Whitefield),education,12.951599,77.761148,3.8,0,0,synthetic
+syn1085,Synthetic education 1085 (Majestic),education,12.976978,77.57341,3.5,1,0,synthetic
+syn1086,Synthetic restaurant 1086 (Hebbal),restaurant,13.03471,77.594088,3.1,1,0,synthetic
+syn1087,Synthetic atm 1087 (Koramangala),atm,12.936151,77.624635,,1,0,synthetic
+syn1088,Synthetic restaurant 1088 (Banashankari),restaurant,12.917379,77.551324,4.6,1,0,synthetic
+syn1089,Synthetic restaurant 1089 (Jayanagar),restaurant,12.920877,77.617009,2.8,1,0,synthetic
+syn1090,Synthetic restaurant 1090 (Whitefield),restaurant,12.98913,77.762686,2.8,1,0,synthetic
+syn1091,Synthetic restaurant 1091 (Koramangala),restaurant,12.940931,77.621776,4.0,1,0,synthetic
+syn1092,Synthetic hospital 1092 (Yelahanka),hospital,13.101646,77.599483,3.8,1,0,synthetic
+syn1093,Synthetic atm 1093 (Jayanagar),atm,12.930065,77.606584,,0,0,synthetic
+syn1094,Synthetic pharmacy 1094 (Hebbal),pharmacy,13.040618,77.586412,4.7,1,0,synthetic
+syn1095,Synthetic restaurant 1095 (Koramangala),restaurant,12.936047,77.624048,4.9,1,0,synthetic
+syn1096,Synthetic pharmacy 1096 (Hebbal),pharmacy,13.054956,77.59522,3.4,1,0,synthetic
+syn1097,Synthetic hospital 1097 (Malleshwaram),hospital,13.001806,77.576859,2.5,1,0,synthetic
+syn1098,Synthetic hospital 1098 (Koramangala),hospital,12.930605,77.618186,3.6,1,1,synthetic
+syn1099,Synthetic education 1099 (Whitefield),education,12.978515,77.757488,3.4,1,0,synthetic
+syn1100,Synthetic restaurant 1100 (Yelahanka),restaurant,13.102546,77.594237,4.9,1,0,synthetic
+syn1101,Synthetic atm 1101 (Yelahanka),atm,13.11159,77.611669,,0,0,synthetic
+syn1102,Synthetic restaurant 1102 (Jayanagar),restaurant,12.918576,77.601683,4.7,1,0,synthetic
+syn1103,Synthetic restaurant 1103 (Jayanagar),restaurant,12.929554,77.605208,2.7,1,0,synthetic
+syn1104,Synthetic petrol 1104 (Indiranagar),petrol,12.978036,77.641379,,1,0,synthetic
+syn1105,Synthetic petrol 1105 (Indiranagar),petrol,12.984816,77.625617,,1,0,synthetic
+syn1106,Synthetic atm 1106 (Whitefield),atm,12.976971,77.749749,,1,0,synthetic
+syn1107,Synthetic pharmacy 1107 (Indiranagar),pharmacy,12.97679,77.639973,4.4,1,0,synthetic
+syn1108,Synthetic pharmacy 1108 (Electronic City),pharmacy,12.834092,77.660618,3.5,1,0,synthetic
+syn1109,Synthetic petrol 1109 (MG Road),petrol,12.98456,77.585899,,1,0,synthetic
+syn1110,Synthetic pharmacy 1110 (Electronic City),pharmacy,12.848499,77.660235,4.7,1,0,synthetic
+syn1111,Synthetic pharmacy 1111 (MG Road),pharmacy,12.978462,77.608894,4.9,1,0,synthetic
+syn1112,Synthetic petrol 1112 (Mysore Road),petrol,12.933684,77.497228,,1,0,synthetic
+syn1113,Synthetic restaurant 1113 (Banashankari),restaurant,12.924336,77.546345,3.1,0,0,synthetic
+syn1114,Synthetic atm 1114 (Whitefield),atm,12.978623,77.754068,,1,0,synthetic
+syn1115,Synthetic restaurant 1115 (Yelahanka),restaurant,13.099993,77.595381,3.6,1,0,synthetic
+syn1116,Synthetic hospital 1116 (Koramangala),hospital,12.91238,77.616775,2.6,1,1,synthetic
+syn1117,Synthetic education 1117 (Jayanagar),education,12.92252,77.593155,3.1,1,0,synthetic
+syn1118,Synthetic restaurant 1118 (Hebbal),restaurant,13.052511,77.597502,4.8,0,0,synthetic
+syn1119,Synthetic pharmacy 1119 (Hebbal),pharmacy,13.03849,77.615335,3.7,1,0,synthetic
+syn1120,Synthetic hospital 1120 (MG Road),hospital,12.984866,77.622118,4.8,1,0,synthetic
+syn1121,Synthetic atm 1121 (Banashankari),atm,12.947001,77.535143,,1,0,synthetic
+syn1122,Synthetic education 1122 (MG Road),education,12.976849,77.599036,4.0,1,0,synthetic
+syn1123,Synthetic restaurant 1123 (Banashankari),restaurant,12.909607,77.550422,3.5,1,0,synthetic
+syn1124,Synthetic education 1124 (Banashankari),education,12.928343,77.545698,3.8,1,0,synthetic
+syn1125,Synthetic hospital 1125 (Whitefield),hospital,12.97663,77.725261,4.1,1,1,synthetic
+syn1126,Synthetic hospital 1126 (Indiranagar),hospital,12.982779,77.667501,3.1,1,1,synthetic
+syn1127,Synthetic education 1127 (Malleshwaram),education,13.000349,77.590633,2.9,1,0,synthetic
+syn1128,Synthetic pharmacy 1128 (Electronic City),pharmacy,12.864616,77.636612,4.7,1,0,synthetic
+syn1129,Synthetic hospital 1129 (Koramangala),hospital,12.938417,77.638283,2.8,1,0,synthetic
+syn1130,Synthetic restaurant 1130 (Jayanagar),restaurant,12.920247,77.594047,4.8,1,0,synthetic
+syn1131,Synthetic restaurant 1131 (Jayanagar),restaurant,12.918062,77.584607,4.2,1,0,synthetic
+syn1132,Synthetic pharmacy 1132 (Banashankari),pharmacy,12.91998,77.547541,4.7,0,0,synthetic
+syn1133,Synthetic education 1133 (MG Road),education,12.962706,77.575789,3.8,1,0,synthetic
+syn1134,Synthetic restaurant 1134 (Jayanagar),restaurant,12.940332,77.594746,4.8,1,0,synthetic
+syn1135,Synthetic restaurant 1135 (Mysore Road),restaurant,12.926704,77.489817,2.9,1,0,synthetic
+syn1136,Synthetic restaurant 1136 (MG Road),restaurant,12.967059,77.600507,3.8,0,0,synthetic
+syn1137,Synthetic education 1137 (Whitefield),education,12.950832,77.73704,4.4,1,0,synthetic
+syn1138,Synthetic pharmacy 1138 (Yelahanka),pharmacy,13.111462,77.588997,3.9,0,0,synthetic
+syn1139,Synthetic pharmacy 1139 (Mysore Road),pharmacy,12.923852,77.500397,5.0,1,0,synthetic
+syn1140,Synthetic restaurant 1140 (Banashankari),restaurant,12.936548,77.587776,2.8,0,0,synthetic
+syn1141,Synthetic education 1141 (Electronic City),education,12.858896,77.673786,4.3,0,0,synthetic
+syn1142,Synthetic restaurant 1142 (Malleshwaram),restaurant,13.026105,77.580898,4.6,1,0,synthetic
+syn1143,Synthetic education 1143 (Hebbal),education,13.017639,77.59914,4.5,1,0,synthetic
+syn1144,Synthetic restaurant 1144 (Whitefield),restaurant,12.978265,77.762902,3.8,1,0,synthetic
+syn1145,Synthetic education 1145 (Whitefield),education,12.977741,77.71186,3.8,1,0,synthetic
+syn1146,Synthetic restaurant 1146 (Malleshwaram),restaurant,12.981047,77.577159,3.9,1,0,synthetic
+syn1147,Synthetic restaurant 1147 (Electronic City),restaurant,12.858632,77.660293,3.7,1,0,synthetic
+syn1148,Synthetic education 1148 (Banashankari),education,12.930689,77.554789,2.8,1,0,synthetic
+syn1149,Synthetic restaurant 1149 (Malleshwaram),restaurant,13.00672,77.578007,4.2,1,0,synthetic
+syn1150,Synthetic restaurant 1150 (MG Road),restaurant,12.952969,77.630997,4.2,1,0,synthetic
+syn1151,Synthetic education 1151 (Hebbal),education,13.039355,77.606168,4.9,1,0,synthetic
+syn1152,Synthetic pharmacy 1152 (Whitefield),pharmacy,12.985878,77.762599,2.7,1,0,synthetic
+syn1153,Synthetic atm 1153 (Mysore Road),atm,12.936809,77.499401,,1,0,synthetic
+syn1154,Synthetic restaurant 1154 (Jayanagar),restaurant,12.917014,77.560347,4.4,1,0,synthetic
+syn1155,Synthetic atm 1155 (Hebbal),atm,13.0151,77.591641,,0,0,synthetic
+syn1156,Synthetic pharmacy 1156 (Hebbal),pharmacy,13.024754,77.597228,3.0,1,0,synthetic
+syn1157,Synthetic petrol 1157 (Koramangala),petrol,12.944575,77.648031,,1,0,synthetic
+syn1158,Synthetic emergency 1158 (Banashankari),emergency,12.93276,77.551731,,1,1,synthetic
+syn1159,Synthetic restaurant 1159 (Malleshwaram),restaurant,12.996751,77.567168,3.0,1,0,synthetic
+syn1160,Synthetic restaurant 1160 (Malleshwaram),restaurant,13.001988,77.562592,4.0,1,0,synthetic
+syn1161,Synthetic pharmacy 1161 (Whitefield),pharmacy,12.970531,77.748529,3.5,1,0,synthetic
+syn1162,Synthetic atm 1162 (Yelahanka),atm,13.105685,77.596628,,1,0,synthetic
+syn1163,Synthetic education 1163 (Majestic),education,12.970893,77.574491,3.8,1,0,synthetic
+syn1164,Synthetic petrol 1164 (MG Road),petrol,12.981013,77.626075,,1,0,synthetic
+syn1165,Synthetic atm 1165 (Indiranagar),atm,12.98332,77.643171,,1,0,synthetic
+syn1166,Synthetic restaurant 1166 (Majestic),restaurant,12.978811,77.559148,4.2,1,0,synthetic
+syn1167,Synthetic emergency 1167 (Jayanagar),emergency,12.918961,77.570107,,0,1,synthetic
+syn1168,Synthetic emergency 1168 (MG Road),emergency,12.976237,77.610139,,0,1,synthetic
+syn1169,Synthetic pharmacy 1169 (Koramangala),pharmacy,12.923681,77.640193,2.7,1,0,synthetic
+syn1170,Synthetic restaurant 1170 (Mysore Road),restaurant,12.915591,77.510233,3.4,1,0,synthetic
+syn1171,Synthetic education 1171 (Mysore Road),education,12.908796,77.482644,3.0,1,0,synthetic
+syn1172,Synthetic pharmacy 1172 (Banashankari),pharmacy,12.92181,77.561236,2.7,1,0,synthetic
+syn1173,Synthetic pharmacy 1173 (Electronic City),pharmacy,12.83227,77.665131,4.3,1,0,synthetic
+syn1174,Synthetic atm 1174 (Mysore Road),atm,12.918173,77.490938,,1,0,synthetic
+syn1175,Synthetic restaurant 1175 (Koramangala),restaurant,12.934539,77.624558,4.7,1,0,synthetic
+syn1176,Synthetic restaurant 1176 (Jayanagar),restaurant,12.942593,77.606742,4.9,1,0,synthetic
+syn1177,Synthetic restaurant 1177 (Jayanagar),restaurant,12.93775,77.57852,4.7,1,0,synthetic
+syn1178,Synthetic education 1178 (Yelahanka),education,13.102943,77.58787,4.9,1,0,synthetic
+syn1179,Synthetic atm 1179 (Hebbal),atm,13.025952,77.620865,,1,0,synthetic
+syn1180,Synthetic restaurant 1180 (Banashankari),restaurant,12.936081,77.549971,2.9,1,0,synthetic
+syn1181,Synthetic education 1181 (Whitefield),education,12.943984,77.726567,4.1,1,0,synthetic
+syn1182,Synthetic restaurant 1182 (Yelahanka),restaurant,13.08579,77.578403,4.7,1,0,synthetic
+syn1183,Synthetic restaurant 1183 (Koramangala),restaurant,12.932435,77.621999,4.3,1,0,synthetic
+syn1184,Synthetic pharmacy 1184 (Whitefield),pharmacy,12.972434,77.729461,3.7,1,0,synthetic
+syn1185,Synthetic restaurant 1185 (MG Road),restaurant,12.984429,77.587516,3.7,1,0,synthetic
+syn1186,Synthetic petrol 1186 (Mysore Road),petrol,12.920286,77.501485,,1,0,synthetic
+syn1187,Synthetic restaurant 1187 (MG Road),restaurant,12.959894,77.601841,4.5,1,0,synthetic
+syn1188,Synthetic education 1188 (MG Road),education,12.974614,77.599691,4.8,0,0,synthetic
+syn1189,Synthetic restaurant 1189 (MG Road),restaurant,12.975701,77.60659,2.8,1,0,synthetic
+syn1190,Synthetic atm 1190 (Electronic City),atm,12.844038,77.659966,,1,0,synthetic
+syn1191,Synthetic atm 1191 (Whitefield),atm,12.952026,77.76613,,1,0,synthetic
+syn1192,Synthetic restaurant 1192 (Koramangala),restaurant,12.949176,77.62572,3.2,0,0,synthetic
+syn1193,Synthetic restaurant 1193 (Banashankari),restaurant,12.936834,77.543665,3.8,1,0,synthetic
+syn1194,Synthetic restaurant 1194 (Indiranagar),restaurant,12.979257,77.642254,4.4,1,0,synthetic
+syn1195,Synthetic education 1195 (Banashankari),education,12.935934,77.55953,4.8,1,0,synthetic
+syn1196,Synthetic restaurant 1196 (Indiranagar),restaurant,12.987761,77.646492,3.8,1,0,synthetic
+syn1197,Synthetic education 1197 (Hebbal),education,13.02632,77.64049,3.4,1,0,synthetic
+syn1198,Synthetic restaurant 1198 (MG Road),restaurant,12.971789,77.630532,3.3,1,0,synthetic
+syn1199,Synthetic atm 1199 (Hebbal),atm,13.045357,77.581138,,1,0,synthetic
+syn1200,Synthetic education 1200 (Malleshwaram),education,13.005114,77.579088,3.3,1,0,synthetic
+syn1201,Synthetic education 1201 (Jayanagar),education,12.922724,77.593261,4.7,0,0,synthetic
+syn1202,Synthetic restaurant 1202 (Yelahanka),restaurant,13.099292,77.599344,4.3,0,0,synthetic
+syn1203,Synthetic pharmacy 1203 (MG Road),pharmacy,12.97815,77.61118,2.6,1,0,synthetic
+syn1204,Synthetic restaurant 1204 (Malleshwaram),restaurant,13.005072,77.56593,4.0,1,0,synthetic
+syn1205,Synthetic restaurant 1205 (Malleshwaram),restaurant,13.003726,77.57067,3.6,1,0,synthetic
+syn1206,Synthetic atm 1206 (Yelahanka),atm,13.095674,77.600537,,1,0,synthetic
+syn1207,Synthetic restaurant 1207 (MG Road),restaurant,12.983453,77.601818,2.7,1,0,synthetic
+syn1208,Synthetic education 1208 (Jayanagar),education,12.916122,77.58297,3.5,1,0,synthetic
+syn1209,Synthetic atm 1209 (Koramangala),atm,12.947306,77.633437,,1,0,synthetic
+syn1210,Synthetic restaurant 1210 (Whitefield),restaurant,12.955675,77.76717,4.3,1,0,synthetic
+syn1211,Synthetic atm 1211 (Majestic),atm,12.993182,77.57149,,1,0,synthetic
+syn1212,Synthetic hospital 1212 (Jayanagar),hospital,12.916426,77.58277,3.8,1,0,synthetic
+syn1213,Synthetic restaurant 1213 (Koramangala),restaurant,12.95761,77.62834,4.9,1,0,synthetic
+syn1214,Synthetic pharmacy 1214 (Yelahanka),pharmacy,13.102984,77.609277,2.8,1,0,synthetic
+syn1215,Synthetic atm 1215 (MG Road),atm,12.969093,77.609834,,1,0,synthetic
+syn1216,Synthetic atm 1216 (Indiranagar),atm,12.966845,77.651583,,0,0,synthetic
+syn1217,Synthetic restaurant 1217 (Whitefield),restaurant,12.959791,77.729573,4.2,1,0,synthetic
+syn1218,Synthetic pharmacy 1218 (Indiranagar),pharmacy,12.968667,77.606785,4.0,1,0,synthetic
+syn1219,Synthetic restaurant 1219 (Koramangala),restaurant,12.920457,77.619125,4.4,1,0,synthetic
+syn1220,Synthetic restaurant 1220 (MG Road),restaurant,12.964375,77.60644,3.9,0,0,synthetic
+syn1221,Synthetic education 1221 (Hebbal),education,13.03897,77.590359,3.9,1,0,synthetic
+syn1222,Synthetic restaurant 1222 (Majestic),restaurant,12.982008,77.570495,3.0,1,0,synthetic
+syn1223,Synthetic atm 1223 (Banashankari),atm,12.926939,77.560294,,0,0,synthetic
+syn1224,Synthetic petrol 1224 (Malleshwaram),petrol,12.996438,77.561357,,1,0,synthetic
+syn1225,Synthetic atm 1225 (Indiranagar),atm,12.985288,77.636828,,0,0,synthetic
+syn1226,Synthetic restaurant 1226 (Koramangala),restaurant,12.939719,77.632634,4.5,1,0,synthetic
+syn1227,Synthetic restaurant 1227 (Indiranagar),restaurant,12.987263,77.655569,4.8,1,0,synthetic
+syn1228,Synthetic restaurant 1228 (Electronic City),restaurant,12.845222,77.660032,3.3,1,0,synthetic
+syn1229,Synthetic restaurant 1229 (Majestic),restaurant,12.976648,77.597257,4.6,1,0,synthetic
+syn1230,Synthetic atm 1230 (Koramangala),atm,12.938078,77.62416,,1,0,synthetic
+syn1231,Synthetic education 1231 (Yelahanka),education,13.102577,77.59434,3.5,1,0,synthetic
+syn1232,Synthetic restaurant 1232 (Mysore Road),restaurant,12.924635,77.504919,4.2,0,0,synthetic
+syn1233,Synthetic atm 1233 (Banashankari),atm,12.921909,77.549405,,1,0,synthetic
+syn1234,Synthetic restaurant 1234 (Yelahanka),restaurant,13.096625,77.60539,3.6,1,0,synthetic
+syn1235,Synthetic restaurant 1235 (Yelahanka),restaurant,13.102927,77.604251,4.8,1,0,synthetic
+syn1236,Synthetic restaurant 1236 (Whitefield),restaurant,12.963611,77.756661,4.6,1,0,synthetic
+syn1237,Synthetic restaurant 1237 (Koramangala),restaurant,12.909959,77.626455,3.4,0,0,synthetic
+syn1238,Synthetic restaurant 1238 (Whitefield),restaurant,12.967894,77.749895,3.8,1,0,synthetic
+syn1239,Synthetic restaurant 1239 (Majestic),restaurant,12.963176,77.572348,3.6,1,0,synthetic
+syn1240,Synthetic restaurant 1240 (Indiranagar),restaurant,12.967957,77.641806,4.5,1,0,synthetic
+syn1241,Synthetic atm 1241 (Yelahanka),atm,13.106583,77.595932,,1,0,synthetic
+syn1242,Synthetic education 1242 (MG Road),education,12.979443,77.59838,2.5,1,0,synthetic
+syn1243,Synthetic restaurant 1243 (Majestic),restaurant,12.965637,77.563036,3.7,1,0,synthetic
+syn1244,Synthetic education 1244 (Hebbal),education,13.051383,77.611093,2.7,1,0,synthetic
+syn1245,Synthetic petrol 1245 (Majestic),petrol,12.969175,77.563894,,0,0,synthetic
+syn1246,Synthetic pharmacy 1246 (Majestic),pharmacy,12.982965,77.585236,4.5,1,0,synthetic
+syn1247,Synthetic pharmacy 1247 (Yelahanka),pharmacy,13.101348,77.60314,3.1,1,0,synthetic
+syn1248,Synthetic restaurant 1248 (Mysore Road),restaurant,12.940941,77.495619,4.8,1,0,synthetic
+syn1249,Synthetic restaurant 1249 (Banashankari),restaurant,12.930183,77.548696,3.8,1,0,synthetic
+syn1250,Synthetic restaurant 1250 (Koramangala),restaurant,12.935715,77.611708,2.5,1,0,synthetic
+syn1251,Synthetic atm 1251 (Whitefield),atm,12.970169,77.748884,,0,0,synthetic
+syn1252,Synthetic emergency 1252 (Yelahanka),emergency,13.060698,77.616326,,1,1,synthetic
+syn1253,Synthetic restaurant 1253 (Yelahanka),restaurant,13.133755,77.567668,3.7,0,0,synthetic
+syn1254,Synthetic petrol 1254 (Indiranagar),petrol,12.976939,77.636843,,1,0,synthetic
+syn1255,Synthetic atm 1255 (Malleshwaram),atm,12.993121,77.565653,,1,0,synthetic
+syn1256,Synthetic pharmacy 1256 (MG Road),pharmacy,12.976302,77.603276,3.0,1,0,synthetic
+syn1257,Synthetic petrol 1257 (MG Road),petrol,12.99839,77.613279,,0,0,synthetic
+syn1258,Synthetic restaurant 1258 (Banashankari),restaurant,12.942548,77.56211,3.4,1,0,synthetic
+syn1259,Synthetic restaurant 1259 (Koramangala),restaurant,12.941526,77.617394,3.5,0,0,synthetic
+syn1260,Synthetic atm 1260 (Majestic),atm,12.95237,77.610432,,1,0,synthetic
+syn1261,Synthetic restaurant 1261 (Mysore Road),restaurant,12.947733,77.493975,3.1,1,0,synthetic
+syn1262,Synthetic education 1262 (Banashankari),education,12.919881,77.54732,4.8,1,0,synthetic
+syn1263,Synthetic pharmacy 1263 (Jayanagar),pharmacy,12.91807,77.586472,3.5,1,0,synthetic
+syn1264,Synthetic emergency 1264 (Yelahanka),emergency,13.102917,77.587923,,1,1,synthetic
+syn1265,Synthetic education 1265 (MG Road),education,12.949159,77.61077,4.0,1,0,synthetic
+syn1266,Synthetic restaurant 1266 (Whitefield),restaurant,12.966565,77.75092,4.0,1,0,synthetic
+syn1267,Synthetic education 1267 (Yelahanka),education,13.103262,77.643361,4.4,1,0,synthetic
+syn1268,Synthetic atm 1268 (MG Road),atm,12.977081,77.602121,,1,0,synthetic
+syn1269,Synthetic atm 1269 (Banashankari),atm,12.921615,77.535025,,1,0,synthetic
+syn1270,Synthetic hospital 1270 (Jayanagar),hospital,12.932063,77.571759,3.5,1,1,synthetic
+syn1271,Synthetic restaurant 1271 (Yelahanka),restaurant,13.100932,77.596572,4.2,1,0,synthetic
+syn1272,Synthetic atm 1272 (Majestic),atm,12.976788,77.562305,,1,0,synthetic
+syn1273,Synthetic restaurant 1273 (Hebbal),restaurant,13.047478,77.592231,3.8,1,0,synthetic
+syn1274,Synthetic education 1274 (Majestic),education,12.967576,77.57337,4.1,1,0,synthetic
+syn1275,Synthetic restaurant 1275 (Malleshwaram),restaurant,13.02103,77.57055,4.3,1,0,synthetic
+syn1276,Synthetic restaurant 1276 (Koramangala),restaurant,12.933196,77.63065,3.3,0,0,synthetic
+syn1277,Synthetic education 1277 (Electronic City),education,12.827874,77.672745,4.7,0,0,synthetic
+syn1278,Synthetic pharmacy 1278 (Yelahanka),pharmacy,13.113151,77.606113,3.7,1,0,synthetic
+syn1279,Synthetic atm 1279 (MG Road),atm,12.977251,77.610093,,0,0,synthetic
+syn1280,Synthetic hospital 1280 (Malleshwaram),hospital,13.002209,77.569133,4.5,1,1,synthetic
+syn1281,Synthetic pharmacy 1281 (Electronic City),pharmacy,12.838149,77.655191,4.1,0,0,synthetic
+syn1282,Synthetic education 1282 (Mysore Road),education,12.981016,77.468941,3.9,1,0,synthetic
+syn1283,Synthetic pharmacy 1283 (Whitefield),pharmacy,12.995974,77.750876,4.1,0,0,synthetic
+syn1284,Synthetic pharmacy 1284 (Jayanagar),pharmacy,12.910503,77.595222,2.9,1,0,synthetic
+syn1285,Synthetic hospital 1285 (Indiranagar),hospital,12.972552,77.649601,3.3,1,0,synthetic
+syn1286,Synthetic petrol 1286 (Mysore Road),petrol,12.924405,77.500724,,1,0,synthetic
+syn1287,Synthetic emergency 1287 (Indiranagar),emergency,13.008764,77.638332,,1,1,synthetic
+syn1288,Synthetic petrol 1288 (MG Road),petrol,12.974145,77.612289,,1,0,synthetic
+syn1289,Synthetic pharmacy 1289 (Indiranagar),pharmacy,12.980179,77.634421,4.5,1,0,synthetic
+syn1290,Synthetic hospital 1290 (MG Road),hospital,13.002608,77.621994,4.2,1,1,synthetic
+syn1291,Synthetic education 1291 (Malleshwaram),education,12.998479,77.559548,3.4,1,0,synthetic
+syn1292,Synthetic restaurant 1292 (Majestic),restaurant,12.992849,77.547862,4.6,0,0,synthetic
+syn1293,Synthetic emergency 1293 (Majestic),emergency,12.975352,77.57551,,1,1,synthetic
+syn1294,Synthetic restaurant 1294 (Mysore Road),restaurant,12.930461,77.489088,2.8,1,0,synthetic
+syn1295,Synthetic atm 1295 (Majestic),atm,12.984433,77.578792,,1,0,synthetic
+syn1296,Synthetic education 1296 (Hebbal),education,13.003817,77.615161,2.6,1,0,synthetic
+syn1297,Synthetic emergency 1297 (Yelahanka),emergency,13.112793,77.604691,,1,1,synthetic
+syn1298,Synthetic restaurant 1298 (Yelahanka),restaurant,13.107397,77.585044,3.5,1,0,synthetic
+syn1299,Synthetic education 1299 (Whitefield),education,12.970508,77.748928,3.5,1,0,synthetic
+syn1300,Synthetic pharmacy 1300 (Hebbal),pharmacy,13.035763,77.597507,3.4,1,0,synthetic
+syn1301,Synthetic atm 1301 (MG Road),atm,12.973196,77.60993,,1,0,synthetic
+syn1302,Synthetic restaurant 1302 (Koramangala),restaurant,12.935899,77.610189,2.7,1,0,synthetic
+syn1303,Synthetic restaurant 1303 (Indiranagar),restaurant,12.964795,77.630969,4.2,0,0,synthetic
+syn1304,Synthetic emergency 1304 (Yelahanka),emergency,13.112249,77.589901,,0,1,synthetic
+syn1305,Synthetic restaurant 1305 (Yelahanka),restaurant,13.094633,77.577286,2.8,1,0,synthetic
+syn1306,Synthetic restaurant 1306 (Jayanagar),restaurant,12.929508,77.593666,2.6,1,0,synthetic
+syn1307,Synthetic education 1307 (Mysore Road),education,12.919806,77.525658,4.9,1,0,synthetic
+syn1308,Synthetic restaurant 1308 (Banashankari),restaurant,12.91833,77.552437,4.2,1,0,synthetic
+syn1309,Synthetic petrol 1309 (Yelahanka),petrol,13.100114,77.598329,,1,0,synthetic
+syn1310,Synthetic atm 1310 (Hebbal),atm,13.034507,77.585785,,1,0,synthetic
+syn1311,Synthetic restaurant 1311 (Whitefield),restaurant,12.950427,77.782841,4.3,1,0,synthetic
+syn1312,Synthetic atm 1312 (Indiranagar),atm,13.025752,77.610961,,1,0,synthetic
+syn1313,Synthetic atm 1313 (Mysore Road),atm,12.932557,77.474865,,1,0,synthetic
+syn1314,Synthetic atm 1314 (Malleshwaram),atm,13.022043,77.553743,,1,0,synthetic
+syn1315,Synthetic atm 1315 (Whitefield),atm,12.994843,77.748169,,1,0,synthetic
+syn1316,Synthetic restaurant 1316 (Hebbal),restaurant,13.036061,77.601087,4.4,1,0,synthetic
+syn1317,Synthetic emergency 1317 (MG Road),emergency,12.986852,77.610103,,1,1,synthetic
+syn1318,Synthetic restaurant 1318 (Banashankari),restaurant,12.924421,77.549749,4.5,1,0,synthetic
+syn1319,Synthetic restaurant 1319 (Banashankari),restaurant,12.92409,77.547847,3.8,0,0,synthetic
+syn1320,Synthetic pharmacy 1320 (Mysore Road),pharmacy,12.929932,77.49651,3.9,1,0,synthetic
+syn1321,Synthetic restaurant 1321 (Mysore Road),restaurant,12.920137,77.493768,2.9,1,0,synthetic
+syn1322,Synthetic restaurant 1322 (Mysore Road),restaurant,12.915879,77.49925,4.3,1,0,synthetic
+syn1323,Synthetic restaurant 1323 (Indiranagar),restaurant,12.979816,77.66299,3.7,1,0,synthetic
+syn1324,Synthetic atm 1324 (Whitefield),atm,12.96641,77.764948,,1,0,synthetic
+syn1325,Synthetic hospital 1325 (Hebbal),hospital,13.035107,77.596993,3.6,1,1,synthetic
+syn1326,Synthetic petrol 1326 (Hebbal),petrol,13.044551,77.579441,,1,0,synthetic
+syn1327,Synthetic emergency 1327 (Indiranagar),emergency,12.974455,77.642136,,0,1,synthetic
+syn1328,Synthetic education 1328 (Whitefield),education,12.99392,77.771684,3.1,1,0,synthetic
+syn1329,Synthetic restaurant 1329 (Malleshwaram),restaurant,13.009823,77.555723,3.2,0,0,synthetic
+syn1330,Synthetic education 1330 (Hebbal),education,13.032818,77.600834,4.6,0,0,synthetic
+syn1331,Synthetic restaurant 1331 (MG Road),restaurant,12.979638,77.590398,4.1,0,0,synthetic
+syn1332,Synthetic restaurant 1332 (Electronic City),restaurant,12.858398,77.659022,4.4,1,0,synthetic
+syn1333,Synthetic atm 1333 (Banashankari),atm,12.926436,77.53276,,0,0,synthetic
+syn1334,Synthetic restaurant 1334 (Mysore Road),restaurant,12.926461,77.502884,3.9,1,0,synthetic
+syn1335,Synthetic restaurant 1335 (Electronic City),restaurant,12.827953,77.666532,2.6,1,0,synthetic
+syn1336,Synthetic pharmacy 1336 (Majestic),pharmacy,12.959268,77.5936,3.5,1,0,synthetic
+syn1337,Synthetic education 1337 (Koramangala),education,12.935493,77.627855,3.4,1,0,synthetic
+syn1338,Synthetic education 1338 (Jayanagar),education,12.934348,77.602301,4.0,1,0,synthetic
+syn1339,Synthetic restaurant 1339 (Jayanagar),restaurant,12.909503,77.605398,3.5,1,0,synthetic
+syn1340,Synthetic restaurant 1340 (Banashankari),restaurant,12.934534,77.535226,3.4,0,0,synthetic
+syn1341,Synthetic restaurant 1341 (Indiranagar),restaurant,12.972543,77.637146,3.3,1,0,synthetic
+syn1342,Synthetic restaurant 1342 (Whitefield),restaurant,12.968112,77.757063,2.7,1,0,synthetic
+syn1343,Synthetic atm 1343 (Malleshwaram),atm,13.007309,77.564159,,1,0,synthetic
+syn1344,Synthetic atm 1344 (Malleshwaram),atm,12.998312,77.544677,,1,0,synthetic
+syn1345,Synthetic emergency 1345 (Mysore Road),emergency,12.921749,77.492372,,1,1,synthetic
+syn1346,Synthetic education 1346 (Whitefield),education,12.955178,77.69503,3.0,1,0,synthetic
+syn1347,Synthetic restaurant 1347 (Banashankari),restaurant,12.930303,77.544657,4.9,1,0,synthetic
+syn1348,Synthetic atm 1348 (Majestic),atm,12.967989,77.570008,,1,0,synthetic
+syn1349,Synthetic atm 1349 (Mysore Road),atm,12.912132,77.508488,,1,0,synthetic
+syn1350,Synthetic emergency 1350 (Electronic City),emergency,12.808758,77.654818,,1,1,synthetic
+syn1351,Synthetic emergency 1351 (MG Road),emergency,12.981582,77.592436,,1,1,synthetic
+syn1352,Synthetic education 1352 (Indiranagar),education,12.997461,77.679061,3.1,1,0,synthetic
+syn1353,Synthetic education 1353 (Mysore Road),education,12.914747,77.485326,2.5,1,0,synthetic
+syn1354,Synthetic pharmacy 1354 (Hebbal),pharmacy,13.029231,77.610458,3.1,1,0,synthetic
+syn1355,Synthetic pharmacy 1355 (Banashankari),pharmacy,12.933254,77.549908,3.0,1,0,synthetic
+syn1356,Synthetic pharmacy 1356 (MG Road),pharmacy,12.976436,77.61163,3.5,1,0,synthetic
+syn1357,Synthetic restaurant 1357 (Mysore Road),restaurant,12.935817,77.503009,4.8,1,0,synthetic
+syn1358,Synthetic petrol 1358 (Koramangala),petrol,12.94601,77.617852,,1,0,synthetic
+syn1359,Synthetic restaurant 1359 (Majestic),restaurant,12.988589,77.560994,4.5,1,0,synthetic
+syn1360,Synthetic atm 1360 (Indiranagar),atm,12.955462,77.623353,,0,0,synthetic
+syn1361,Synthetic restaurant 1361 (Whitefield),restaurant,12.958615,77.740818,2.6,0,0,synthetic
+syn1362,Synthetic education 1362 (Mysore Road),education,12.928002,77.49837,4.3,1,0,synthetic
+syn1363,Synthetic education 1363 (Yelahanka),education,13.079811,77.588688,5.0,0,0,synthetic
+syn1364,Synthetic petrol 1364 (Indiranagar),petrol,12.988678,77.649823,,1,0,synthetic
+syn1365,Synthetic pharmacy 1365 (Whitefield),pharmacy,12.97134,77.750378,2.7,1,0,synthetic
+syn1366,Synthetic atm 1366 (MG Road),atm,12.98413,77.585318,,0,0,synthetic
+syn1367,Synthetic pharmacy 1367 (Koramangala),pharmacy,12.931461,77.616469,2.8,1,0,synthetic
+syn1368,Synthetic pharmacy 1368 (Koramangala),pharmacy,12.905842,77.647652,2.7,0,0,synthetic
+syn1369,Synthetic restaurant 1369 (Jayanagar),restaurant,12.917473,77.583156,3.4,1,0,synthetic
+syn1370,Synthetic atm 1370 (Electronic City),atm,12.844068,77.660168,,1,0,synthetic
+syn1371,Synthetic restaurant 1371 (Malleshwaram),restaurant,13.00088,77.566531,3.1,1,0,synthetic
+syn1372,Synthetic atm 1372 (Indiranagar),atm,12.960867,77.652691,,1,0,synthetic
+syn1373,Synthetic restaurant 1373 (Yelahanka),restaurant,13.099841,77.596362,3.1,1,0,synthetic
+syn1374,Synthetic restaurant 1374 (Yelahanka),restaurant,13.121402,77.589151,4.9,1,0,synthetic
+syn1375,Synthetic restaurant 1375 (Koramangala),restaurant,12.937744,77.611951,4.1,1,0,synthetic
+syn1376,Synthetic emergency 1376 (Majestic),emergency,12.950147,77.532306,,1,1,synthetic
+syn1377,Synthetic education 1377 (Electronic City),education,12.839257,77.688876,4.3,1,0,synthetic
+syn1378,Synthetic pharmacy 1378 (Hebbal),pharmacy,13.046594,77.583515,3.7,1,0,synthetic
+syn1379,Synthetic education 1379 (MG Road),education,12.976114,77.591195,2.6,1,0,synthetic
+syn1380,Synthetic atm 1380 (Whitefield),atm,12.966895,77.745426,,1,0,synthetic
+syn1381,Synthetic hospital 1381 (Mysore Road),hospital,12.920137,77.481714,4.1,0,1,synthetic
+syn1382,Synthetic emergency 1382 (Banashankari),emergency,12.932155,77.52213,,1,1,synthetic
+syn1383,Synthetic atm 1383 (Yelahanka),atm,13.104232,77.597719,,1,0,synthetic
+syn1384,Synthetic restaurant 1384 (Majestic),restaurant,12.975902,77.57262,3.1,1,0,synthetic
+syn1385,Synthetic pharmacy 1385 (Hebbal),pharmacy,13.027332,77.593364,3.9,1,0,synthetic
+syn1386,Synthetic restaurant 1386 (Malleshwaram),restaurant,12.9893,77.555224,2.9,1,0,synthetic
+syn1387,Synthetic restaurant 1387 (MG Road),restaurant,12.99853,77.585448,4.6,1,0,synthetic
+syn1388,Synthetic education 1388 (Banashankari),education,12.939093,77.5483,3.1,1,0,synthetic
+syn1389,Synthetic pharmacy 1389 (MG Road),pharmacy,12.977282,77.606362,3.7,1,0,synthetic
+syn1390,Synthetic pharmacy 1390 (Jayanagar),pharmacy,12.936103,77.581667,3.3,1,0,synthetic
+syn1391,Synthetic atm 1391 (Electronic City),atm,12.833294,77.66571,,1,0,synthetic
+syn1392,Synthetic education 1392 (MG Road),education,13.008767,77.592687,4.5,1,0,synthetic
+syn1393,Synthetic emergency 1393 (Mysore Road),emergency,12.931068,77.495385,,0,1,synthetic
+syn1394,Synthetic restaurant 1394 (Jayanagar),restaurant,12.924593,77.594851,4.1,1,0,synthetic
+syn1395,Synthetic hospital 1395 (Koramangala),hospital,12.935954,77.622501,3.3,1,1,synthetic
+syn1396,Synthetic petrol 1396 (Banashankari),petrol,12.923616,77.562212,,1,0,synthetic
+syn1397,Synthetic atm 1397 (Yelahanka),atm,13.109502,77.578095,,0,0,synthetic
+syn1398,Synthetic education 1398 (Indiranagar),education,12.9651,77.642463,3.6,1,0,synthetic
+syn1399,Synthetic restaurant 1399 (Koramangala),restaurant,12.945558,77.626903,3.4,1,0,synthetic
+syn1400,Synthetic pharmacy 1400 (Jayanagar),pharmacy,12.921957,77.589176,3.3,1,0,synthetic
+syn1401,Synthetic emergency 1401 (Majestic),emergency,12.978907,77.576428,,1,1,synthetic
+syn1402,Synthetic restaurant 1402 (Indiranagar),restaurant,13.00344,77.588082,3.5,1,0,synthetic
+syn1403,Synthetic pharmacy 1403 (Majestic),pharmacy,12.986109,77.568269,3.7,1,0,synthetic
+syn1404,Synthetic restaurant 1404 (Malleshwaram),restaurant,13.031386,77.564614,4.9,1,0,synthetic
+syn1405,Synthetic atm 1405 (Koramangala),atm,12.921131,77.626454,,1,0,synthetic
+syn1406,Synthetic restaurant 1406 (Yelahanka),restaurant,13.104669,77.572371,4.5,1,0,synthetic
+syn1407,Synthetic pharmacy 1407 (Majestic),pharmacy,12.976028,77.571894,3.9,1,0,synthetic
+syn1408,Synthetic atm 1408 (Majestic),atm,12.963035,77.574233,,1,0,synthetic
+syn1409,Synthetic education 1409 (Indiranagar),education,12.980386,77.623247,3.9,1,0,synthetic
+syn1410,Synthetic hospital 1410 (Jayanagar),hospital,12.926175,77.597124,5.0,1,1,synthetic
+syn1411,Synthetic atm 1411 (Hebbal),atm,13.025985,77.601244,,1,0,synthetic
+syn1412,Synthetic hospital 1412 (Yelahanka),hospital,13.110282,77.593907,4.5,1,0,synthetic
+syn1413,Synthetic emergency 1413 (Hebbal),emergency,13.031767,77.592656,,1,1,synthetic
+syn1414,Synthetic restaurant 1414 (Koramangala),restaurant,12.923232,77.633693,4.7,1,0,synthetic
+syn1415,Synthetic hospital 1415 (Jayanagar),hospital,12.924143,77.594081,3.2,1,0,synthetic
+syn1416,Synthetic petrol 1416 (Banashankari),petrol,12.932491,77.543941,,1,0,synthetic
+syn1417,Synthetic petrol 1417 (Malleshwaram),petrol,12.989585,77.564571,,1,0,synthetic
+syn1418,Synthetic pharmacy 1418 (Indiranagar),pharmacy,12.990707,77.63105,3.7,1,0,synthetic
+syn1419,Synthetic pharmacy 1419 (Malleshwaram),pharmacy,13.015757,77.555216,3.8,1,0,synthetic
+syn1420,Synthetic restaurant 1420 (Malleshwaram),restaurant,13.004957,77.561794,2.9,1,0,synthetic
+syn1421,Synthetic pharmacy 1421 (Hebbal),pharmacy,13.016853,77.605152,2.6,1,0,synthetic
+syn1422,Synthetic pharmacy 1422 (Koramangala),pharmacy,12.94351,77.61155,4.5,1,0,synthetic
+syn1423,Synthetic restaurant 1423 (Banashankari),restaurant,12.930298,77.553542,5.0,1,0,synthetic
+syn1424,Synthetic atm 1424 (Mysore Road),atm,12.919463,77.495454,,0,0,synthetic
+syn1425,Synthetic restaurant 1425 (Hebbal),restaurant,13.079064,77.588736,4.1,1,0,synthetic
+syn1426,Synthetic restaurant 1426 (Yelahanka),restaurant,13.098222,77.595647,3.2,1,0,synthetic
+syn1427,Synthetic petrol 1427 (Yelahanka),petrol,13.10927,77.607125,,1,0,synthetic
+syn1428,Synthetic education 1428 (Jayanagar),education,12.906367,77.606577,4.5,1,0,synthetic
+syn1429,Synthetic atm 1429 (Hebbal),atm,13.062057,77.594708,,1,0,synthetic
+syn1430,Synthetic atm 1430 (Electronic City),atm,12.838134,77.658619,,1,0,synthetic
+syn1431,Synthetic atm 1431 (Whitefield),atm,12.973388,77.748364,,1,0,synthetic
+syn1432,Synthetic atm 1432 (Jayanagar),atm,12.942162,77.58391,,0,0,synthetic
+syn1433,Synthetic restaurant 1433 (Electronic City),restaurant,12.844851,77.663339,4.4,1,0,synthetic
+syn1434,Synthetic emergency 1434 (Hebbal),emergency,13.028841,77.598266,,1,1,synthetic
+syn1435,Synthetic restaurant 1435 (Jayanagar),restaurant,12.923066,77.592911,4.5,1,0,synthetic
+syn1436,Synthetic restaurant 1436 (Banashankari),restaurant,12.902298,77.546148,2.8,1,0,synthetic
+syn1437,Synthetic atm 1437 (Banashankari),atm,12.927131,77.557433,,1,0,synthetic
+syn1438,Synthetic atm 1438 (Jayanagar),atm,12.940041,77.623009,,1,0,synthetic
+syn1439,Synthetic emergency 1439 (Koramangala),emergency,12.935813,77.623209,,1,1,synthetic
+syn1440,Synthetic restaurant 1440 (Indiranagar),restaurant,12.979227,77.644088,3.7,0,0,synthetic
+syn1441,Synthetic pharmacy 1441 (Malleshwaram),pharmacy,12.987445,77.573042,3.4,1,0,synthetic
+syn1442,Synthetic atm 1442 (Yelahanka),atm,13.091275,77.602098,,1,0,synthetic
+syn1443,Synthetic education 1443 (Indiranagar),education,12.998961,77.665402,5.0,1,0,synthetic
+syn1444,Synthetic pharmacy 1444 (Yelahanka),pharmacy,13.100711,77.609388,4.1,1,0,synthetic
+syn1445,Synthetic restaurant 1445 (MG Road),restaurant,12.972751,77.614692,3.0,1,0,synthetic
+syn1446,Synthetic emergency 1446 (Jayanagar),emergency,12.928442,77.601735,,1,1,synthetic
+syn1447,Synthetic restaurant 1447 (Majestic),restaurant,12.987369,77.560622,4.1,0,0,synthetic
+syn1448,Synthetic atm 1448 (Mysore Road),atm,12.935824,77.526347,,0,0,synthetic
+syn1449,Synthetic education 1449 (Jayanagar),education,12.926417,77.600372,4.8,1,0,synthetic
+syn1450,Synthetic hospital 1450 (Banashankari),hospital,12.926782,77.550813,3.6,0,1,synthetic
+syn1451,Synthetic atm 1451 (Majestic),atm,12.965087,77.586875,,0,0,synthetic
+syn1452,Synthetic atm 1452 (Malleshwaram),atm,13.003295,77.564427,,0,0,synthetic
+syn1453,Synthetic restaurant 1453 (Whitefield),restaurant,12.969764,77.749778,2.6,1,0,synthetic
+syn1454,Synthetic pharmacy 1454 (Hebbal),pharmacy,13.037606,77.626993,3.1,1,0,synthetic
+syn1455,Synthetic restaurant 1455 (Indiranagar),restaurant,12.97329,77.650299,3.7,1,0,synthetic
+syn1456,Synthetic education 1456 (Mysore Road),education,12.917051,77.515214,4.1,1,0,synthetic
+syn1457,Synthetic education 1457 (Whitefield),education,12.987596,77.755538,4.8,0,0,synthetic
+syn1458,Synthetic hospital 1458 (Hebbal),hospital,13.036566,77.573771,4.6,0,1,synthetic
+syn1459,Synthetic restaurant 1459 (Electronic City),restaurant,12.845404,77.66072,4.1,1,0,synthetic
+syn1460,Synthetic atm 1460 (Whitefield),atm,12.97874,77.739494,,1,0,synthetic
+syn1461,Synthetic restaurant 1461 (Whitefield),restaurant,12.969567,77.764264,4.5,1,0,synthetic
+syn1462,Synthetic restaurant 1462 (Majestic),restaurant,12.967672,77.578198,3.0,1,0,synthetic
+syn1463,Synthetic petrol 1463 (MG Road),petrol,12.950094,77.610243,,1,0,synthetic
+syn1464,Synthetic restaurant 1464 (Malleshwaram),restaurant,12.986749,77.572509,4.9,0,0,synthetic
+syn1465,Synthetic restaurant 1465 (Jayanagar),restaurant,12.93018,77.609398,4.6,1,0,synthetic
+syn1466,Synthetic hospital 1466 (MG Road),hospital,12.982373,77.584637,2.9,1,1,synthetic
+syn1467,Synthetic education 1467 (Indiranagar),education,12.961481,77.618525,2.5,1,0,synthetic
+syn1468,Synthetic restaurant 1468 (Malleshwaram),restaurant,13.002003,77.563539,3.4,1,0,synthetic
+syn1469,Synthetic restaurant 1469 (Mysore Road),restaurant,12.910778,77.500593,3.9,0,0,synthetic
+syn1470,Synthetic emergency 1470 (Indiranagar),emergency,12.972168,77.634113,,1,1,synthetic
+syn1471,Synthetic restaurant 1471 (Hebbal),restaurant,13.027915,77.614585,4.8,1,0,synthetic
+syn1472,Synthetic education 1472 (Electronic City),education,12.84372,77.65935,4.8,0,0,synthetic
+syn1473,Synthetic pharmacy 1473 (Majestic),pharmacy,12.991126,77.576725,4.8,1,0,synthetic
+syn1474,Synthetic pharmacy 1474 (Whitefield),pharmacy,12.967961,77.745409,4.9,1,0,synthetic
+syn1475,Synthetic pharmacy 1475 (Yelahanka),pharmacy,13.075262,77.610109,3.6,1,0,synthetic
+syn1476,Synthetic atm 1476 (Yelahanka),atm,13.094803,77.594194,,0,0,synthetic
+syn1477,Synthetic pharmacy 1477 (Jayanagar),pharmacy,12.963669,77.564781,4.7,1,0,synthetic
+syn1478,Synthetic atm 1478 (Whitefield),atm,12.968373,77.753168,,0,0,synthetic
+syn1479,Synthetic atm 1479 (Electronic City),atm,12.840465,77.659959,,1,0,synthetic
+syn1480,Synthetic hospital 1480 (Mysore Road),hospital,12.918916,77.494173,4.4,1,1,synthetic
+syn1481,Synthetic petrol 1481 (Electronic City),petrol,12.849197,77.664222,,0,0,synthetic
+syn1482,Synthetic hospital 1482 (Indiranagar),hospital,12.983614,77.630848,3.0,1,1,synthetic
+syn1483,Synthetic restaurant 1483 (Jayanagar),restaurant,12.924845,77.593688,3.3,1,0,synthetic
+syn1484,Synthetic atm 1484 (Yelahanka),atm,13.131502,77.604643,,1,0,synthetic
+syn1485,Synthetic restaurant 1485 (Majestic),restaurant,12.976256,77.57338,3.0,1,0,synthetic
+syn1486,Synthetic atm 1486 (Koramangala),atm,12.928649,77.631414,,0,0,synthetic
+syn1487,Synthetic restaurant 1487 (Jayanagar),restaurant,12.932525,77.595194,4.1,1,0,synthetic
+syn1488,Synthetic education 1488 (Majestic),education,12.987427,77.574624,4.7,1,0,synthetic
+syn1489,Synthetic emergency 1489 (Mysore Road),emergency,12.920713,77.455982,,0,1,synthetic
+syn1490,Synthetic restaurant 1490 (Yelahanka),restaurant,13.093668,77.618657,4.6,1,0,synthetic
+syn1491,Synthetic restaurant 1491 (Malleshwaram),restaurant,13.002573,77.577323,3.9,1,0,synthetic
+syn1492,Synthetic restaurant 1492 (Jayanagar),restaurant,12.914572,77.615115,4.4,0,0,synthetic
+syn1493,Synthetic petrol 1493 (Majestic),petrol,12.980918,77.570162,,1,0,synthetic
+syn1494,Synthetic restaurant 1494 (Majestic),restaurant,12.98724,77.558891,3.1,0,0,synthetic
+syn1495,Synthetic restaurant 1495 (Jayanagar),restaurant,12.927989,77.604875,4.7,1,0,synthetic
+syn1496,Synthetic pharmacy 1496 (Electronic City),pharmacy,12.837353,77.662883,3.9,1,0,synthetic
+syn1497,Synthetic emergency 1497 (MG Road),emergency,12.967217,77.624373,,1,1,synthetic
+syn1498,Synthetic atm 1498 (MG Road),atm,12.977645,77.611947,,1,0,synthetic
+syn1499,Synthetic restaurant 1499 (Malleshwaram),restaurant,13.000598,77.573406,3.4,1,0,synthetic
